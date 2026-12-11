@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عباس اقبالی مطلق | وکیل پایه‌یک دادگستری</title>
+    <meta name="description" content="وب‌سایت رسمی عباس اقبالی مطلق، وکیل پایه‌یک دادگستری، مدیر حقوقی و پژوهشگر.">
+    <!-- فونت وزیرمتن -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+    <!-- آیکون‌ها -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #050505; /* مشکی عمیق */
+            --surface-color: #121212;
+            --gold-primary: #d4af37;
+            --gold-light: #f3e5ab;
+            --text-main: #f5f5f5;
+            --text-muted: #a3a3a3;
+            --border-color: #262626;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Vazirmatn', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        .container {
+            width: min(1000px, 92%);
+            margin-inline: auto;
+        }
+
+        /* --- Header --- */
+        header {
+            padding: 15px 0;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+            background: rgba(5, 5, 5, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+        header h2 {
+            font-size: 17px;
+            color: var(--gold-primary);
+            font-weight: 700;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding: 60px 0 40px;
+            text-align: center;
+            position: relative;
+        }
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 45px);
+            font-weight: 800;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #fff, var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero p {
+            color: var(--text-muted);
+            font-size: 15px;
+            max-width: 600px;
+            margin: 0 auto 20px;
+            font-weight: 500;
+        }
+        .hero .experience {
+            display: inline-block;
+            padding: 8px 25px;
+            border: 1px solid var(--gold-primary);
+            border-radius: 50px;
+            color: var(--gold-primary);
+            font-size: 14px;
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        /* --- Section Titles --- */
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+        .section-title h2 {
+            font-size: 24px;
+            color: var(--text-main);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 50%;
+            transform: translateX(-50%);
+            width: 40px; height: 2px;
+            background-color: var(--gold-primary);
+        }
+
+        /* --- About / Resume Section --- */
+        .about {
+            padding: 40px 0;
+            background-color: var(--surface-color);
+        }
+        .bio-text {
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+        .bio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .bio-box {
+            background: var(--bg-color);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: 0.3s;
+        }
+        .bio-box:hover {
+            border-color: var(--gold-primary);
+        }
+        .bio-box h3 {
+            color: var(--gold-primary);
+            font-size: 16px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px dashed var(--border-color);
+            padding-bottom: 10px;
+        }
+        .bio-box ul {
+            list-style: none;
+        }
+        .bio-box ul li {
+            font-size: 13.5px;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            position: relative;
+            padding-right: 15px;
+        }
+        .bio-box ul li::before {
+            content: '•';
+            color: var(--gold-primary);
+            position: absolute;
+            right: 0;
+            top: -2px;
+            font-size: 18px;
+        }
+
+        /* --- Specialties --- */
+        .specialties {
+            padding: 60px 0;
+        }
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 15px;
+        }
+        .s-card {
+            background: var(--surface-color);
+            padding: 20px 15px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+        }
+        .s-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold-primary);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.08);
+        }
+        .s-card i {
+            font-size: 28px;
+            color: var(--gold-primary);
+            margin-bottom: 12px;
+        }
+        .s-card h3 {
+            font-size: 14px;
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        /* --- Contact --- */
+        .contact {
+            padding: 60px 0 80px;
+            text-align: center;
+            background-color: var(--surface-color);
+            border-top: 1px solid var(--border-color);
+        }
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        .c-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 22px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            background: var(--bg-color);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            transition: 0.3s;
+        }
+        .c-btn i { font-size: 18px; color: var(--gold-primary); }
+        .c-btn:hover {
+            border-color: var(--gold-primary);
+            background: rgba(212, 175, 55, 0.1);
+            transform: translateY(-3px);
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: var(--text-muted);
+            background-color: var(--bg-color);
+        }
+
+        /* --- Floating Action Buttons --- */
+        .fab-container {
+            position: fixed;
+            bottom: 25px;
+            left: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 100;
+        }
+        .fab {
+            width: 50px; height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            color: #000;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+            transition: 0.3s;
+        }
+        .fab:hover { transform: scale(1.1); }
+        .fab-phone { background: var(--gold-primary); }
+        .fab-telegram { background: #0088cc; color: #fff; }
+        
+        @media(max-width: 600px) {
+            .hero h1 { font-size: 26px; }
+            .contact-links { flex-direction: column; align-items: stretch; }
+            .c-btn { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h2>⚖️ عباس اقبالی مطلق</h2>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>عباس اقبالی مطلق</h1>
+            <p>وکیل پایه‌یک دادگستری | مدیر حقوقی | شاعر، نویسنده و پژوهشگر</p>
+            <div class="experience">دارای سابقه کار سال‌ها در عرصه حقوقی و قضایی</div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>درباره من و رزومه</h2>
+            </div>
+            <div class="bio-text">
+                <p>
+                    فارغ‌التحصیل دانشگاه فردوسی مشهد، عضو مرکز وکلای قوه قضاییه و مدیر حقوقی شرکت فرآورده‌های سیمان شرق. بخش قابل توجهی از فعالیت حرفه‌ای اینجانب بر دعاوی ملکی، حقوق موقوفات، اختلافات مرتبط با املاک و اراضی آستان قدس رضوی، دعاوی خانواده و مسائل حقوقی ناشی از قراردادها متمرکز است. در کنار فعالیت حقوقی، در زمینه تألیف، پژوهش‌های حقوقی و فعالیت‌های ادبی نیز اشتغال دارم.
+                </p>
+            </div>
+            
+            <div class="bio-grid">
+                <div class="bio-box">
+                    <h3><i class="fa-solid fa-briefcase"></i> سوابق حرفه‌ای و اجرایی</h3>
+                    <ul>
+                        <li>وکیل پایه‌یک دادگستری و عضو مرکز وکلای قوه قضاییه</li>
+                        <li>مدیر حقوقی شرکت فرآورده‌های سیمان شرق</li>
+                        <li>قبول و پیگیری دعاوی حقوقی و تجاری در مراجع قضایی</li>
+                        <li>تنظیم و نظارت بر اجرای قراردادهای تجاری و صنعتی</li>
+                        <li>مدیریت پرونده‌های حقوقی و اجرایی شرکت‌ها</li>
+                        <li>ارائه راهکارهای حقوقی در اختلافات قراردادی و ملکی</li>
+                    </ul>
+                </div>
+                <div class="bio-box">
+                    <h3><i class="fa-solid fa-book-open"></i> سوابق علمی و تألیفی</h3>
+                    <ul>
+                        <li>کتاب «برای خودم»</li>
+                        <li>کتاب «آیینه‌ها و آیه‌ها»</li>
+                        <li>پژوهش در مبانی فقهی و حقوقی موقوفات</li>
+                        <li>تحلیل حقوقی قراردادهای هوشمند و فناوری بلاک‌چین</li>
+                        <li>روان‌شناسی رفتار انسان و لایه‌های پنهان شخصیت</li>
+                        <li>ادبیات معاصر و پیوند ادبیات با مفاهیم انسانی</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="specialties">
+        <div class="container">
+            <div class="section-title">
+                <h2>حوزه‌های تخصصی</h2>
+            </div>
+            <div class="grid-cards">
+                <div class="s-card">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <h3>دعاوی حقوقی</h3>
+                </div>
+                <div class="s-card">
+                    <i class="fa-solid fa-people-roof"></i>
+                    <h3>دعاوی خانواده</h3>
+                </div>
+                <div class="s-card">
+                    <i class="fa-solid fa-house-chimney"></i>
+                    <h3>دعاوی ملکی</h3>
+                </div>
+                <div class="s-card">
+                    <i class="fa-solid fa-gavel"></i>
+                    <h3>دعاوی کیفری</h3>
+                </div>
+                <div class="s-card">
+                    <i class="fa-solid fa-mosque"></i>
+                    <h3>اوقاف و آستان قدس</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>رزرو مشاوره و ارتباط</h2>
+            </div>
+            <p style="color: var(--text-muted); font-size: 14px;">جهت هماهنگی مشاوره حقوقی یا ارسال مدارک، از راه‌های زیر با ما در تماس باشید.</p>
+            <div class="contact-links">
+                <a href="tel:09156522735" class="c-btn">
+                    <i class="fa-solid fa-phone"></i> ۰۹۱۵۶۵۲۲۷۳۵
+                </a>
+                <a href="mailto:abbaseghbali64@gmail.com" class="c-btn">
+                    <i class="fa-solid fa-envelope"></i> ایمیل
+                </a>
+                <a href="https://t.me/Eghbali64" target="_blank" class="c-btn">
+                    <i class="fa-brands fa-telegram"></i> تلگرام
+                </a>
+                <a href="https://eitaa.com/eghbali6425" target="_blank" class="c-btn">
+                    <i class="fa-solid fa-paper-plane"></i> ایتا
+                </a>
+                <a href="https://instagram.com/eghbali9195" target="_blank" class="c-btn">
+                    <i class="fa-brands fa-instagram"></i> اینستاگرام
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© تمامی حقوق برای عباس اقبالی مطلق محفوظ است.</p>
+    </footer>
+
+    <!-- دکمه‌های تماس شناور -->
+    <div class="fab-container">
+        <a href="tel:09156522735" class="fab fab-phone" title="تماس فوری"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://t.me/Eghbali64" target="_blank" class="fab fab-telegram" title="پیام در تلگرام"><i class="fa-brands fa-telegram"></i></a>
+    </div>
+
+</body>
+  </html>
