@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --bg-color: #050505; /* مشکی عمیق */
+            --bg-color: #050505;
             --surface-color: #121212;
             --gold-primary: #d4af37;
             --gold-light: #f3e5ab;
@@ -203,7 +203,7 @@
 
         /* --- Contact --- */
         .contact {
-            padding: 60px 0 80px;
+            padding: 60px 0;
             text-align: center;
             background-color: var(--surface-color);
             border-top: 1px solid var(--border-color);
@@ -235,6 +235,66 @@
             transform: translateY(-3px);
         }
 
+        /* --- Reviews Section (جدید) --- */
+        .reviews {
+            padding: 60px 0 80px;
+            background-color: var(--bg-color);
+        }
+        .review-form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--surface-color);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .form-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: var(--gold-primary);
+            font-weight: 600;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-color);
+            color: var(--text-main);
+            font-family: inherit;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold-primary);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.1);
+        }
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        .submit-btn {
+            width: 100%;
+            justify-content: center;
+            background: var(--gold-primary) !important;
+            color: #000 !important;
+            border: none !important;
+            font-weight: 800;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        .submit-btn:hover {
+            background: var(--gold-light) !important;
+            transform: translateY(-3px);
+        }
+
         /* --- Footer --- */
         footer {
             text-align: center;
@@ -242,6 +302,7 @@
             font-size: 12px;
             color: var(--text-muted);
             background-color: var(--bg-color);
+            border-top: 1px solid var(--border-color);
         }
 
         /* --- Floating Action Buttons --- */
@@ -274,6 +335,7 @@
             .hero h1 { font-size: 26px; }
             .contact-links { flex-direction: column; align-items: stretch; }
             .c-btn { justify-content: center; }
+            .review-form-container { padding: 20px; }
         }
     </style>
 </head>
@@ -387,6 +449,37 @@
         </div>
     </section>
 
+    <!-- بخش جدید: نظرات و دیدگاه‌ها -->
+    <section class="reviews">
+        <div class="container">
+            <div class="section-title">
+                <h2>نظرات و دیدگاه‌ها</h2>
+            </div>
+            <div class="review-form-container">
+                <!-- فرم ارسال نظر به ایمیل شما -->
+                <form action="https://formsubmit.co/abbaseghbali64@gmail.com" method="POST">
+                    <!-- تنظیمات فرم‌سابمیت -->
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="نظر جدید از سایت وکالت">
+                    
+                    <div class="form-group">
+                        <label>نام و نام خانوادگی</label>
+                        <input type="text" name="name" required placeholder="نام شما...">
+                    </div>
+                    <div class="form-group">
+                        <label>شماره تماس یا ایمیل (اختیاری)</label>
+                        <input type="text" name="contact" placeholder="جهت پاسخگویی...">
+                    </div>
+                    <div class="form-group">
+                        <label>متن نظر یا تجربه شما</label>
+                        <textarea name="message" required placeholder="نظر یا تجربه خود را با ما به اشتراک بگذارید..."></textarea>
+                    </div>
+                    <button type="submit" class="c-btn submit-btn">ثبت و ارسال نظر</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
     <footer>
         <p>© تمامی حقوق برای عباس اقبالی مطلق محفوظ است.</p>
     </footer>
@@ -398,4 +491,4 @@
     </div>
 
 </body>
-  </html>
+    </html>
