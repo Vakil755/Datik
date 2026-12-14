@@ -3,10 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- جلوگیری از بلاک شدن عکس توسط هاست تصاویر -->
+    <meta name="referrer" content="no-referrer">
     <title>عباس اقبالی مطلق | وکیل پایه‌یک دادگستری</title>
     <meta name="description" content="وب‌سایت رسمی عباس اقبالی مطلق، وکیل پایه‌یک دادگستری، مدیر حقوقی و پژوهشگر.">
     
-    <!-- فونت جدید: استعداد (بسیار خوانا و مدرن) -->
+    <!-- فونت خاص و لوکس «مربا» (Morabba) -->
+    <link href="https://v1.fontapi.ir/css/Morabba" rel="stylesheet" type="text/css" />
+    <link href="https://cdn.fontcdn.ir/Font/Persian/Morabba/Morabba.css" rel="stylesheet" type="text/css" />
+    <!-- فونت پشتیبان -->
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/estedad-font@v9.0.0/dist/font-face.css" rel="stylesheet" />
     
     <!-- آیکون‌ها -->
@@ -27,14 +32,14 @@
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: 'Estedad', sans-serif; /* فونت تغییر کرد */
+            font-family: 'Morabba', 'Estedad', sans-serif;
             scroll-behavior: smooth;
         }
 
         body {
             background-color: var(--bg-color);
             color: var(--text-main);
-            line-height: 1.8;
+            line-height: 1.9;
             overflow-x: hidden;
         }
 
@@ -57,7 +62,7 @@
             backdrop-filter: blur(10px);
         }
         header h2 {
-            font-size: 17px;
+            font-size: 18px;
             color: var(--gold-primary);
             font-weight: 700;
         }
@@ -69,17 +74,18 @@
             position: relative;
         }
         .profile-pic {
-            width: 160px;
-            height: 160px;
+            width: 165px;
+            height: 165px;
             border-radius: 50%;
             object-fit: cover;
             border: 3px solid var(--gold-primary);
-            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.35);
             margin: 0 auto 20px;
             display: block;
+            background-color: var(--surface-color);
         }
         .hero h1 {
-            font-size: clamp(30px, 5vw, 45px);
+            font-size: clamp(30px, 5vw, 46px);
             font-weight: 800;
             margin-bottom: 10px;
             background: linear-gradient(to right, #fff, var(--gold-light));
@@ -89,7 +95,7 @@
         .hero p {
             color: var(--text-muted);
             font-size: 16px;
-            max-width: 600px;
+            max-width: 650px;
             margin: 0 auto 20px;
             font-weight: 500;
         }
@@ -109,18 +115,19 @@
             margin-bottom: 35px;
         }
         .section-title h2 {
-            font-size: 24px;
+            font-size: 26px;
             color: var(--text-main);
             position: relative;
             display: inline-block;
             padding-bottom: 10px;
+            font-weight: 700;
         }
         .section-title h2::after {
             content: '';
             position: absolute;
             bottom: 0; left: 50%;
             transform: translateX(-50%);
-            width: 40px; height: 2px;
+            width: 45px; height: 2px;
             background-color: var(--gold-primary);
         }
 
@@ -154,7 +161,7 @@
         }
         .bio-box h3 {
             color: var(--gold-primary);
-            font-size: 16px;
+            font-size: 17px;
             margin-bottom: 15px;
             display: flex;
             align-items: center;
@@ -190,11 +197,12 @@
         }
         .gallery img {
             width: 100%;
-            height: 250px;
+            height: 260px;
             object-fit: cover;
             border-radius: 12px;
             border: 1px solid var(--border-color);
             transition: 0.3s;
+            background-color: var(--bg-color);
         }
         .gallery img:hover {
             border-color: var(--gold-primary);
@@ -260,6 +268,7 @@
             border: 1px solid var(--border-color);
             color: var(--text-main);
             transition: 0.3s;
+            cursor: pointer;
         }
         .c-btn i { font-size: 18px; color: var(--gold-primary); }
         .c-btn:hover {
@@ -366,8 +375,8 @@
         
         @media(max-width: 600px) {
             .hero h1 { font-size: 26px; }
-            .profile-pic { width: 130px; height: 130px; }
-            .gallery img { height: 200px; }
+            .profile-pic { width: 135px; height: 135px; }
+            .gallery img { height: 210px; }
             .contact-links { flex-direction: column; align-items: stretch; }
             .c-btn { justify-content: center; }
             .review-form-container { padding: 20px; }
@@ -384,8 +393,8 @@
 
     <section class="hero">
         <div class="container">
-            <!-- لینک عکس پروفایل جایگزین شد -->
-            <img src="https://i.postimg.cc/sgydgpTs/profile.jpg" alt="عباس اقبالی مطلق" class="profile-pic">
+            <!-- عکس پروفایل جدید از uupload -->
+            <img src="https://s6.uupload.ir/files/profile_doc58.jpg" referrerpolicy="no-referrer" alt="عباس اقبالی مطلق" class="profile-pic">
             <h1>عباس اقبالی مطلق</h1>
             <p>وکیل پایه‌یک دادگستری | مدیر حقوقی | شاعر، نویسنده و پژوهشگر</p>
             <div class="experience">دارای سابقه کار سال‌ها در عرصه حقوقی و قضایی</div>
@@ -428,10 +437,10 @@
                 </div>
             </div>
 
-            <!-- لینک عکس‌های سمینار جایگزین شد -->
+            <!-- عکس‌های سمینار جدید از uupload -->
             <div class="gallery">
-                <img src="https://i.postimg.cc/CMfWCvtz/seminar1.jpg" alt="سخنرانی عباس اقبالی مطلق">
-                <img src="https://i.postimg.cc/52fTVft5/seminar2.jpg" alt="سمینار حقوقی">
+                <img src="https://s6.uupload.ir/files/seminar1_jsvnn.jpg" referrerpolicy="no-referrer" alt="سخنرانی عباس اقبالی مطلق">
+                <img src="https://s6.uupload.ir/files/seminar2_tl9ie.jpg" referrerpolicy="no-referrer" alt="سمینار حقوقی">
             </div>
 
         </div>
@@ -533,4 +542,4 @@
     </div>
 
 </body>
-    </html>
+</html>
