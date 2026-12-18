@@ -42,6 +42,10 @@
             overflow-x: hidden;
         }
 
+        body.modal-open {
+            overflow: hidden;
+        }
+
         a { text-decoration: none; color: inherit; }
 
         .container {
@@ -203,7 +207,7 @@
             transform: scale(1.02);
         }
 
-        /* --- Document Card (بخش فایل دادنامه) --- */
+        /* --- Document Card --- */
         .doc-card {
             margin-top: 25px;
             background: var(--bg-color);
@@ -262,6 +266,97 @@
             background: var(--gold-light);
             transform: translateY(-2px);
             box-shadow: 0 6px 15px rgba(212, 175, 55, 0.25);
+        }
+
+        /* --- Modal (پنجره نمایش دادنامه) --- */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.88);
+            backdrop-filter: blur(6px);
+            z-index: 999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+        }
+        .modal-overlay.active {
+            display: flex;
+        }
+        .modal-box {
+            background: var(--surface-color);
+            border: 2px solid var(--gold-primary);
+            border-radius: 16px;
+            width: min(760px, 96%);
+            height: 88vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 0 40px rgba(212, 175, 55, 0.25);
+        }
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 20px;
+            border-bottom: 1px solid var(--border-color);
+            background: var(--bg-color);
+        }
+        .modal-header h3 {
+            color: var(--gold-primary);
+            font-size: 16px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .modal-close {
+            background: transparent;
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            font-size: 18px;
+            cursor: pointer;
+            display: grid;
+            place-items: center;
+            transition: 0.3s;
+            font-family: inherit;
+        }
+        .modal-close:hover {
+            border-color: var(--gold-primary);
+            color: var(--gold-primary);
+        }
+        .modal-body {
+            padding: 18px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+            background: #0a0a0a;
+        }
+        .doc-page {
+            width: 100%;
+            max-width: 680px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .doc-page span {
+            font-size: 12px;
+            color: var(--gold-primary);
+            font-weight: 600;
+        }
+        .doc-page img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            background: #fff;
+            display: block;
         }
 
         .specialties {
@@ -433,6 +528,8 @@
             .contact-links { flex-direction: column; align-items: stretch; }
             .c-btn { justify-content: center; }
             .review-form-container { padding: 20px; }
+            .modal-box { height: 90vh; }
+            .modal-body { padding: 12px; }
         }
     </style>
 </head>
@@ -494,18 +591,18 @@
                 <img src="https://s6.uupload.ir/files/seminar2_tl9ie.jpg" referrerpolicy="no-referrer" alt="سمینار حقوقی">
             </div>
 
-            <!-- فایل دادنامه تغییر نام (تک دکمه، باز شدن در پنجره جدید) -->
+            <!-- فایل دادنامه تغییر نام -->
             <div class="doc-card">
                 <div class="doc-info">
                     <i class="fa-solid fa-file-signature"></i>
                     <div>
                         <h4>دادنامه تغییر نام</h4>
-                        <p>برای مشاهده متن دادنامه روی دکمه زیر کلیک کنید</p>
+                        <p>برای مشاهده صفحات دادنامه روی دکمه زیر کلیک کنید</p>
                     </div>
                 </div>
-                <a href="https://drive.google.com/file/d/1_7OTowKHWI7ooPNKvfj6uoJXTV-Uzxwv/view" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                <button type="button" id="openDocModal" class="doc-btn">
                     <i class="fa-solid fa-eye"></i> مشاهده دادنامه
-                </a>
+                </button>
             </div>
 
         </div>
@@ -520,65 +617,4 @@
                 <div class="s-card">
                     <i class="fa-solid fa-scale-balanced"></i>
                     <h3>دعاوی حقوقی</h3>
-                </div>
-                <div class="s-card">
-                    <i class="fa-solid fa-people-roof"></i>
-                    <h3>دعاوی خانواده</h3>
-                </div>
-                <div class="s-card">
-                    <i class="fa-solid fa-house-chimney"></i>
-                    <h3>دعاوی ملکی</h3>
-                </div>
-                <div class="s-card">
-                    <i class="fa-solid fa-gavel"></i>
-                    <h3>دعاوی کیفری</h3>
-                </div>
-                <div class="s-card">
-                    <i class="fa-solid fa-mosque"></i>
-                    <h3>اوقاف و آستان قدس</h3>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="contact">
-        <div class="container">
-            <div class="section-title">
-                <h2>رزرو مشاوره و ارتباط</h2>
-            </div>
-            <p style="color: var(--text-muted); font-size: 14px;">جهت هماهنگی مشاوره حقوقی یا ارسال مدارک، از راه‌های زیر با ما در تماس باشید.</p>
-            <div class="contact-links">
-                <a href="tel:09156522735" class="c-btn">
-                    <i class="fa-solid fa-phone"></i> ۰۹۱۵۶۵۲۲۷۳۵
-                </a>
-                <a href="mailto:abbaseghbali64@gmail.com" class="c-btn">
-                    <i class="fa-solid fa-envelope"></i> ایمیل
-                </a>
-                <a href="https://t.me/Eghbali64" target="_blank" class="c-btn">
-                    <i class="fa-brands fa-telegram"></i> تلگرام
-                </a>
-                <a href="https://eitaa.com/eghbali6425" target="_blank" class="c-btn">
-                    <i class="fa-solid fa-paper-plane"></i> ایتا
-                </a>
-                <a href="https://instagram.com/eghbali9195" target="_blank" class="c-btn">
-                    <i class="fa-brands fa-instagram"></i> اینستاگرام
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="reviews">
-        <div class="container">
-            <div class="section-title">
-                <h2>نظرات و دیدگاه‌ها</h2>
-            </div>
-            <div class="review-form-container">
-                <form action="https://formsubmit.co/abbaseghbali64@gmail.com" method="POST">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_subject" value="نظر جدید از سایت وکالت">
-                    
-                    <div class="form-group">
-                        <label>نام و نام خانوادگی</label>
-                        <input type="text" name="name" required placeholder="نام شما...">
-                    </div>
-                    <div class="form-grou
+         
