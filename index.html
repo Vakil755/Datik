@@ -49,7 +49,6 @@
             margin-inline: auto;
         }
 
-        /* --- Header --- */
         header {
             padding: 15px 0;
             text-align: center;
@@ -66,7 +65,6 @@
             font-weight: 700;
         }
 
-        /* --- Hero Section --- */
         .hero {
             padding: 50px 0 40px;
             text-align: center;
@@ -108,7 +106,6 @@
             background: rgba(212, 175, 55, 0.05);
         }
 
-        /* --- Section Titles --- */
         .section-title {
             text-align: center;
             margin-bottom: 35px;
@@ -130,7 +127,6 @@
             background-color: var(--gold-primary);
         }
 
-        /* --- About / Resume Section --- */
         .about {
             padding: 40px 0;
             background-color: var(--surface-color);
@@ -187,7 +183,6 @@
             font-size: 18px;
         }
 
-        /* --- Gallery Section --- */
         .gallery {
             margin-top: 40px;
             display: grid;
@@ -208,7 +203,6 @@
             transform: scale(1.02);
         }
 
-        /* --- Document Card (بخش فایل دادنامه) --- */
         .doc-card {
             margin-top: 25px;
             background: var(--bg-color);
@@ -245,6 +239,12 @@
             font-size: 13px;
             color: var(--text-muted);
         }
+        .doc-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
         .doc-btn {
             display: inline-flex;
             align-items: center;
@@ -265,23 +265,22 @@
             transform: translateY(-2px);
         }
 
-        /* باکس پیش‌نمایش PDF داخل سایت */
         .doc-preview {
             display: none;
             margin-top: 15px;
             border-radius: 12px;
             overflow: hidden;
             border: 1px solid var(--gold-primary);
-            background: #000;
+            background: #fff;
         }
         .doc-preview iframe {
             width: 100%;
-            height: 550px;
+            height: 600px;
             border: none;
             display: block;
+            background: #fff;
         }
 
-        /* --- Specialties --- */
         .specialties {
             padding: 60px 0;
         }
@@ -314,7 +313,6 @@
             font-weight: 600;
         }
 
-        /* --- Contact --- */
         .contact {
             padding: 60px 0;
             text-align: center;
@@ -349,7 +347,6 @@
             transform: translateY(-3px);
         }
 
-        /* --- Reviews Section --- */
         .reviews {
             padding: 60px 0 80px;
             background-color: var(--bg-color);
@@ -409,7 +406,6 @@
             transform: translateY(-3px);
         }
 
-        /* --- Footer --- */
         footer {
             text-align: center;
             padding: 20px;
@@ -419,7 +415,6 @@
             border-top: 1px solid var(--border-color);
         }
 
-        /* --- Floating Action Buttons --- */
         .fab-container {
             position: fixed;
             bottom: 25px;
@@ -451,8 +446,9 @@
             .gallery img { height: 210px; }
             .doc-card { flex-direction: column; text-align: center; }
             .doc-info { flex-direction: column; }
+            .doc-actions { width: 100%; flex-direction: column; }
             .doc-btn { width: 100%; justify-content: center; }
-            .doc-preview iframe { height: 420px; }
+            .doc-preview iframe { height: 450px; }
             .contact-links { flex-direction: column; align-items: stretch; }
             .c-btn { justify-content: center; }
             .review-form-container { padding: 20px; }
@@ -512,29 +508,33 @@
                 </div>
             </div>
 
-            <!-- عکس‌های سمینار -->
             <div class="gallery">
                 <img src="https://s6.uupload.ir/files/seminar1_jsvnn.jpg" referrerpolicy="no-referrer" alt="سخنرانی عباس اقبالی مطلق">
                 <img src="https://s6.uupload.ir/files/seminar2_tl9ie.jpg" referrerpolicy="no-referrer" alt="سمینار حقوقی">
             </div>
 
-            <!-- فایل دادنامه تغییر نام (پیش‌نمایش داخل سایت) -->
+            <!-- فایل دادنامه تغییر نام -->
             <div class="doc-card">
                 <div class="doc-info">
                     <i class="fa-solid fa-file-signature"></i>
                     <div>
                         <h4>دادنامه تغییر نام</h4>
-                        <p>برای مشاهده متن دادنامه روی دکمه روبه‌رو کلیک کنید</p>
+                        <p>برای مشاهده متن دادنامه روی دکمه زیر کلیک کنید</p>
                     </div>
                 </div>
-                <button type="button" id="toggleDocBtn" class="doc-btn">
-                    <i class="fa-solid fa-eye"></i> <span>مشاهده دادنامه</span>
-                </button>
+                <div class="doc-actions">
+                    <button type="button" id="toggleDocBtn" class="doc-btn">
+                        <i class="fa-solid fa-eye"></i> <span>مشاهده در سایت</span>
+                    </button>
+                    <a href="https://drive.google.com/file/d/1_7OTowKHWI7ooPNKvfj6uoJXTV-Uzxwv/view" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fa-solid fa-up-right-from-square"></i> پنجره جدید
+                    </a>
+                </div>
             </div>
 
-            <!-- باکس پیش‌نمایش PDF (در ابتدا بسته است) -->
+            <!-- باکس پیش‌نمایش PDF با src مستقیم و درست -->
             <div id="docPreview" class="doc-preview">
-                <iframe src="https://drive.google.com/file/d/1_7OTowKHWI7ooPNKvfj6uoJXTV-Uzxwv/preview" allow="autoplay"></iframe>
+                <iframe id="docFrame" src="https://drive.google.com/file/d/1_7OTowKHWI7ooPNKvfj6uoJXTV-Uzxwv/preview" allow="autoplay"></iframe>
             </div>
 
         </div>
@@ -587,6 +587,4 @@
                     <i class="fa-brands fa-telegram"></i> تلگرام
                 </a>
                 <a href="https://eitaa.com/eghbali6425" target="_blank" class="c-btn">
-                    <i class="fa-solid fa-paper-plane"></i> ایتا
-                </a>
-               
+                
