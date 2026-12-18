@@ -257,11 +257,28 @@
             font-size: 14px;
             font-weight: 600;
             transition: 0.3s;
+            cursor: pointer;
         }
         .doc-btn:hover {
             background: var(--gold-primary);
             color: #000;
             transform: translateY(-2px);
+        }
+
+        /* باکس پیش‌نمایش PDF داخل سایت */
+        .doc-preview {
+            display: none;
+            margin-top: 15px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--gold-primary);
+            background: #000;
+        }
+        .doc-preview iframe {
+            width: 100%;
+            height: 550px;
+            border: none;
+            display: block;
         }
 
         /* --- Specialties --- */
@@ -435,6 +452,7 @@
             .doc-card { flex-direction: column; text-align: center; }
             .doc-info { flex-direction: column; }
             .doc-btn { width: 100%; justify-content: center; }
+            .doc-preview iframe { height: 420px; }
             .contact-links { flex-direction: column; align-items: stretch; }
             .c-btn { justify-content: center; }
             .review-form-container { padding: 20px; }
@@ -500,18 +518,23 @@
                 <img src="https://s6.uupload.ir/files/seminar2_tl9ie.jpg" referrerpolicy="no-referrer" alt="سمینار حقوقی">
             </div>
 
-            <!-- فایل دادنامه تغییر نام (لینک مستقیم گوگل‌درایو) -->
+            <!-- فایل دادنامه تغییر نام (پیش‌نمایش داخل سایت) -->
             <div class="doc-card">
                 <div class="doc-info">
                     <i class="fa-solid fa-file-signature"></i>
                     <div>
                         <h4>دادنامه تغییر نام</h4>
-                        <p>برای مشاهده و دانلود روی دکمه روبه‌رو کلیک کنید</p>
+                        <p>برای مشاهده متن دادنامه روی دکمه روبه‌رو کلیک کنید</p>
                     </div>
                 </div>
-                <a href="https://drive.google.com/uc?export=download&id=1_7OTowKHWI7ooPNKvfj6uoJXTV-Uzxwv" target="_blank" rel="noopener noreferrer" download="دادنامه تغییر نام.pdf" class="doc-btn">
-                    <i class="fa-solid fa-file-pdf"></i> مشاهده / دانلود
-                </a>
+                <button type="button" id="toggleDocBtn" class="doc-btn">
+                    <i class="fa-solid fa-eye"></i> <span>مشاهده دادنامه</span>
+                </button>
+            </div>
+
+            <!-- باکس پیش‌نمایش PDF (در ابتدا بسته است) -->
+            <div id="docPreview" class="doc-preview">
+                <iframe src="https://drive.google.com/file/d/1_7OTowKHWI7ooPNKvfj6uoJXTV-Uzxwv/preview" allow="autoplay"></iframe>
             </div>
 
         </div>
@@ -566,20 +589,4 @@
                 <a href="https://eitaa.com/eghbali6425" target="_blank" class="c-btn">
                     <i class="fa-solid fa-paper-plane"></i> ایتا
                 </a>
-                <a href="https://instagram.com/eghbali9195" target="_blank" class="c-btn">
-                    <i class="fa-brands fa-instagram"></i> اینستاگرام
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- بخش نظرات -->
-    <section class="reviews">
-        <div class="container">
-            <div class="section-title">
-                <h2>نظرات و دیدگاه‌ها</h2>
-            </div>
-            <div class="review-form-container">
-                <form action="https://formsubmit.co/abbaseghbali64@gmail.com" method="POST">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidde
+               
