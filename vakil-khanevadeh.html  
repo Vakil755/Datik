@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>وکیل خانواده در مشهد | طلاق، مهریه، نفقه و حضانت | عباس اقبالی مطلق</title>
+<meta name="description" content="وکیل متخصص دعاوی خانواده در مشهد؛ طلاق توافقی و یک‌طرفه، مطالبه مهریه، نفقه، حضانت و ملاقات فرزند توسط عباس اقبالی مطلق، وکیل پایه‌یک دادگستری.">
+<link href="https://v1.fontapi.ir/css/Morabba" rel="stylesheet">
+<link href="https://cdn.fontcdn.ir/Font/Persian/Morabba/Morabba.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/estedad-font@v9.0.0/dist/font-face.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "وکیل خانواده در مشهد - عباس اقبالی مطلق",
+  "areaServed": {"@type": "City", "name": "مشهد"},
+  "telephone": "+989156522735",
+  "founder": {"@type": "Person", "name": "عباس اقبالی مطلق", "jobTitle": "وکیل پایه‌یک دادگستری"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "مراحل طلاق توافقی در مشهد چگونه است؟", "acceptedAnswer": {"@type": "Answer", "text": "طلاق توافقی ابتدا با تنظیم دادخواست و ارجاع به داوری آغاز شده و پس از توافق بر مهریه، نفقه و حضانت، گواهی عدم امکان سازش صادر و در دفترخانه ثبت می‌شود."}},
+    {"@type": "Question", "name": "مدت زمان مطالبه مهریه چقدر است؟", "acceptedAnswer": {"@type": "Answer", "text": "این مدت به نوع مهریه (منقول یا غیرمنقول)، میزان آن و وضعیت زوج بستگی دارد و پس از بررسی مستندات قابل برآورد است."}},
+    {"@type": "Question", "name": "حضانت فرزند در صورت طلاق با چه کسی است؟", "acceptedAnswer": {"@type": "Answer", "text": "طبق قانون، حضانت تا سن ۷ سال با مادر و پس از آن با پدر است، مگر اینکه دادگاه با توجه به مصلحت کودک تصمیم دیگری بگیرد."}}
+  ]
+}
+</script>
+<style>
+:root{--bg:#050505;--sf:#121212;--gold:#d4af37;--gl:#f3e5ab;--tx:#f5f5f5;--mt:#a3a3a3;--bd:#262626}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Morabba','Estedad',sans-serif;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);line-height:1.9;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1000px,92%);margin:auto}
+header{padding:15px 0;border-bottom:1px solid var(--bd);background:rgba(5,5,5,.95);position:sticky;top:0;z-index:100;backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding-inline:4%}
+header h2{font-size:17px;color:var(--gold)}
+.back{font-size:13px;color:var(--mt);border:1px solid var(--bd);padding:6px 14px;border-radius:50px}
+.back:hover{color:var(--gold);border-color:var(--gold)}
+.hero{padding:55px 0 35px;text-align:center}
+.hero h1{font-size:clamp(26px,4.5vw,40px);font-weight:800;margin-bottom:12px;background:linear-gradient(to right,#fff,var(--gl));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1.5}
+.hero p{color:var(--mt);font-size:15.5px;max-width:750px;margin:0 auto}
+.st{text-align:center;margin-bottom:35px}
+.st h2{font-size:24px;position:relative;display:inline-block;padding-bottom:10px}
+.st h2::after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:45px;height:2px;background:var(--gold)}
+.sec{padding:45px 0;background:var(--sf)}
+.sec2{padding:45px 0}
+.box{background:var(--bg);padding:25px;border-radius:12px;border:1px solid var(--bd);margin-bottom:18px}
+.box:hover{border-color:var(--gold)}
+.box h3{color:var(--gold);font-size:17px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.box p{font-size:14.5px;color:var(--mt);text-align:justify}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.list{list-style:none}
+.list li{font-size:14px;color:var(--mt);margin-bottom:10px;position:relative;padding-right:20px}
+.list li::before{content:'⚖';color:var(--gold);position:absolute;right:0;font-size:13px;top:1px}
+.faq{background:var(--bg);padding:20px 22px;border-radius:12px;border:1px solid var(--bd);margin-bottom:14px}
+.faq h3{color:var(--gl);font-size:15.5px;margin-bottom:8px}
+.faq p{font-size:14px;color:var(--mt);text-align:justify}
+.cta{text-align:center;padding:50px 0}
+.cl{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-top:25px}
+.cb{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:50px;font-size:14px;font-weight:600;background:var(--sf);border:1px solid var(--bd);transition:.3s}
+.cb i{font-size:18px;color:var(--gold)}
+.cb:hover{border-color:var(--gold);background:rgba(212,175,55,.1);transform:translateY(-3px)}
+.goldbtn{background:var(--gold);color:#000;border:none;font-weight:800}
+footer{text-align:center;padding:25px 15px;font-size:13px;color:var(--mt);border-top:1px solid var(--bd)}
+.fabs{position:fixed;bottom:25px;left:20px;display:flex;flex-direction:column;gap:12px;z-index:100}
+.fab{width:50px;height:50px;border-radius:50%;display:flex;justify-content:center;align-items:center;font-size:22px;color:#000;box-shadow:0 4px 15px rgba(0,0,0,.6)}
+.fp{background:var(--gold)}.ft{background:#0088cc;color:#fff}
+@media(max-width:600px){.cl{flex-direction:column}.cb{justify-content:center}}
+</style>
+</head>
+<body>
+<header><h2>⚖️ عباس اقبالی مطلق</h2><a href="index.html" class="back">صفحه اصلی</a></header>
+<section class="hero"><div class="wrap">
+<h1>وکیل خانواده در مشهد</h1>
+<p>ارائه خدمات تخصصی وکالت در دعاوی خانواده شامل طلاق، مهریه، نفقه، حضانت و ملاقات فرزند در مشهد، توسط عباس اقبالی مطلق، وکیل پایه‌یک دادگستری.</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<div class="st"><h2>درباره تخصص خانواده</h2></div>
+<div class="box"><p>دعاوی خانواده از حساس‌ترین پرونده‌های حقوقی هستند که علاوه بر جنبه قانونی، ابعاد روانی و خانوادگی دارند. عباس اقبالی مطلق، وکیل پایه‌یک دادگستری و عضو مرکز وکلای قوه قضاییه، با رویکردی دقیق و مصلحت‌محور، پرونده‌های خانواده را در مشهد پیگیری می‌کند.</p></div>
+</div></section>
+<section class="sec2"><div class="wrap">
+<div class="st"><h2>خدمات تخصصی خانواده در مشهد</h2></div>
+<div class="grid">
+<div class="box"><h3><i class="fa-solid fa-heart-crack"></i> طلاق</h3><ul class="list"><li>طلاق توافقی</li><li>طلاق یک‌طرفه (به درخواست زوج یا زوجه)</li><li>گواهی عدم امکان سازش</li></ul></div>
+<div class="box"><h3><i class="fa-solid fa-coins"></i> مهریه و نفقه</h3><ul class="list"><li>مطالبه مهریه</li><li>مطالبه نفقه گذشته و آینده</li><li>اعسار از پرداخت مهریه</li></ul></div>
+<div class="box"><h3><i class="fa-solid fa-children"></i> فرزندان</h3><ul class="list"><li>حضانت فرزند</li><li>ملاقات فرزند</li><li>تغییر حضانت</li></ul></div>
+<div class="box"><h3><i class="fa-solid fa-scale-balanced"></i> اموال و حقوق مالی</h3><ul class="list"><li>تقسیم اموال مشترک</li><li>اجرت‌المثل و نحله</li><li>دعاوی مرتبط با نکاح</li></ul></div>
+</div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div class="st"><h2>سوالات متداول</h2></div>
+<div class="faq"><h3>مراحل طلاق توافقی در مشهد چگونه است؟</h3><p>ابتدا دادخواست طلاق توافقی ثبت و به داوری ارجاع می‌شود. پس از توافق طرفین بر مهریه، نفقه و حضانت، دادگاه گواهی عدم امکان سازش صادر می‌کند و سپس در دفترخانه ثبت می‌شود.</p></div>
+<div class="faq"><h3>مدت زمان مطالبه مهریه چقدر است؟</h3><p>بسته به نوع مهریه (منقول یا غیرمنقول)، میزان آن و وضعیت مالی زوج متفاوت است و پس از بررسی مستندات، برآورد دقیق‌تری ارائه می‌شود.</p></div>
+<div class="faq"><h3>حضانت فرزند در صورت طلاق با چه کسی است؟</h3><p>طبق قانون تا ۷ سالگی با مادر و پس از آن با پدر است، مگر اینکه دادگاه با توجه به مصلحت کودک تصمیم دیگری بگیرد.</p></div>
+</div></section>
+<section class="cta"><div class="wrap">
+<div class="st"><h2>رزرو مشاوره خانواده در مشهد</h2></div>
+<p style="color:var(--mt);font-size:14px">برای هماهنگی مشاوره محرمانه، تماس بگیرید.</p>
+<div class="cl">
+<a href="tel:09156522735" class="cb goldbtn"><i class="fa-solid fa-phone"></i> ۰۹۱۵۶۵۲۲۷۳۵</a>
+<a href="mailto:abbaseghbali64@gmail.com" class="cb"><i class="fa-solid fa-envelope"></i> ایمیل</a>
+<a href="https://t.me/Eghbali64" target="_blank" class="cb"><i class="fa-brands fa-telegram"></i> تلگرام</a>
+<a href="https://instagram.com/eghbali9195" target="_blank" class="cb"><i class="fa-brands fa-instagram"></i> اینستاگرام</a>
+</div>
+</div></section>
+<footer><p>© تمامی حقوق برای عباس اقبالی مطلق محفوظ است. | <a href="index.html" style="color:var(--gold)">بازگشت به صفحه اصلی</a></p></footer>
+<div class="fabs"><a href="tel:09156522735" class="fab fp"><i class="fa-solid fa-phone"></i></a><a href="https://t.me/Eghbali64" target="_blank" class="fab ft"><i class="fa-brands fa-telegram"></i></a></div>
+</body>
+</html>
