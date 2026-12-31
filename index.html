@@ -42,24 +42,24 @@ header h2{font-size:18px;color:var(--gold)}
 .di i{font-size:32px;color:var(--gold)}
 .di h4{font-size:16px}
 .di p{font-size:13px;color:var(--mt)}
-.dbtn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:50px;background:var(--gold);color:#000;font-size:14px;font-weight:800;transition:.3s}
+.dbtn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:50px;background:var(--gold);color:#000;font-size:14px;font-weight:800;transition:.3s;cursor:pointer}
 .dbtn:hover{background:var(--gl);transform:translateY(-2px)}
 .spec{padding:60px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px}
-.sc{background:var(--sf);padding:20px 15px;border-radius:12px;text-align:center;border:1px solid var(--bd)}
-.sc:hover{transform:translateY(-5px);border-color:var(--gold)}
-.sc i{font-size:28px;color:var(--gold);margin-bottom:12px}
+.sc{background:var(--sf);padding:20px 15px;border-radius:12px;text-align:center;border:1px solid var(--bd);display:block;transition:.3s}
+.sc:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 10px 20px rgba(212,175,55,.08)}
+.sc i{font-size:28px;color:var(--gold);margin-bottom:12px;display:block}
 .sc h3{font-size:15px}
 .contact{padding:60px 0;text-align:center;background:var(--sf);border-top:1px solid var(--bd)}
 .cl{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-top:30px}
-.cb{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:50px;font-size:14px;font-weight:600;background:var(--bg);border:1px solid var(--bd);transition:.3s}
+.cb{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:50px;font-size:14px;font-weight:600;background:var(--bg);border:1px solid var(--bd);transition:.3s;cursor:pointer}
 .cb i{font-size:18px;color:var(--gold)}
 .cb:hover{border-color:var(--gold);background:rgba(212,175,55,.1);transform:translateY(-3px)}
 .rev{padding:60px 0 80px}
 .rbox{max-width:600px;margin:auto;background:var(--sf);padding:30px;border-radius:15px;border:1px solid var(--bd);box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .fg{margin-bottom:20px;text-align:right}
 .fg label{display:block;margin-bottom:8px;font-size:14px;color:var(--gold);font-weight:600}
-.fg input,.fg textarea{width:100%;padding:12px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font-size:14px}
+.fg input,.fg textarea{width:100%;padding:12px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font-size:14px;font-family:inherit}
 .fg textarea{height:120px;resize:vertical}
 .sbtn{width:100%;justify-content:center;background:var(--gold)!important;color:#000!important;border:none!important;font-weight:800;cursor:pointer}
 footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:1px solid var(--bd)}
@@ -138,7 +138,10 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 <div class="cards">
 <div class="sc"><i class="fa-solid fa-scale-balanced"></i><h3>دعاوی حقوقی</h3></div>
 <div class="sc"><i class="fa-solid fa-people-roof"></i><h3>دعاوی خانواده</h3></div>
-<div class="sc"><i class="fa-solid fa-house-chimney"></i><h3>دعاوی ملکی</h3></div>
+
+<!-- کارت ملکی که کلیک‌پذیر شده و به صفحه تخصصی می‌ره -->
+<a href="vakil-maleki.html" class="sc"><i class="fa-solid fa-house-chimney"></i><h3>دعاوی ملکی</h3></a>
+
 <div class="sc"><i class="fa-solid fa-gavel"></i><h3>دعاوی کیفری</h3></div>
 <div class="sc"><i class="fa-solid fa-mosque"></i><h3>اوقاف و آستان قدس</h3></div>
 </div>
@@ -176,7 +179,8 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 <a href="tel:09156522735" class="fab fp"><i class="fa-solid fa-phone"></i></a>
 <a href="https://t.me/Eghbali64" target="_blank" class="fab ft"><i class="fa-brands fa-telegram"></i></a>
 </div>
-<!-- پنجره نمایش دادنامه -->
+
+<!-- پنجره نمایش دادنامه (ترتیب صفحه ۱ و ۲ اصلاح شد) -->
 <div id="docModal" class="modal">
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-file-signature"></i> دادنامه تغییر نام</h3><a href="#docSection" class="mclose">×</a></div>
