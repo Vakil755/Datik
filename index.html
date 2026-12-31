@@ -30,7 +30,6 @@ header h2{font-size:19px;color:var(--gold);font-weight:700}
 .bio{max-width:850px;margin:0 auto 30px;text-align:center;color:var(--mt);font-size:15px}
 .bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
 .box{background:var(--bg);padding:25px;border-radius:12px;border:1px solid var(--bd)}
-.box:hover{border-color:var(--gold)}
 .box h3{color:var(--gold);font-size:16px;margin-bottom:15px;display:flex;gap:10px;border-bottom:1px dashed var(--bd);padding-bottom:10px;align-items:center}
 .box ul{list-style:none}
 .box li{font-size:14px;color:var(--mt);margin-bottom:8px;position:relative;padding-right:15px}
@@ -43,7 +42,6 @@ header h2{font-size:19px;color:var(--gold);font-weight:700}
 .di h4{font-size:16px}
 .di p{font-size:13px;color:var(--mt)}
 .dbtn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:50px;background:var(--gold);color:#000;font-size:14px;font-weight:800;transition:.3s;cursor:pointer}
-.dbtn:hover{background:var(--gl);transform:translateY(-2px)}
 .spec{padding:60px 0;position:relative;z-index:2}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px}
 .sc{background:var(--sf);padding:22px 15px;border-radius:12px;text-align:center;border:1px solid var(--bd);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:.3s;position:relative;z-index:3}
@@ -71,7 +69,7 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 .fp{background:var(--gold)}
 .ft{background:#0088cc;color:#fff}
 
-/* مودال دادنامه */
+/* مودال‌ها */
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9999;display:none;align-items:center;justify-content:center;padding:15px}
 .modal:target{display:flex}
 .mbox{background:var(--sf);border:2px solid var(--gold);border-radius:16px;width:min(760px,96%);height:88vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 0 40px rgba(212,175,55,.25)}
@@ -79,6 +77,12 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 .mhead h3{color:var(--gold);font-size:15px;display:flex;gap:8px}
 .mclose{width:36px;height:36px;border-radius:50%;border:1px solid var(--bd);display:grid;place-items:center;font-size:20px;color:var(--tx)}
 .mbody{padding:18px;overflow-y:auto;display:flex;flex-direction:column;gap:20px;align-items:center;background:#0a0a0a}
+.mbody.txt{display:block;padding:25px;color:var(--mt);font-size:14.5px;line-height:1.9;text-align:justify;align-items:initial;gap:0}
+.mbody.txt h4{color:var(--gold);font-family:'Gandom',sans-serif;font-size:17px;margin:18px 0 8px}
+.mbody.txt ul{list-style:none;margin:8px 0}
+.mbody.txt li{padding-right:18px;position:relative;margin-bottom:7px}
+.mbody.txt li::before{content:'⚖';color:var(--gold);position:absolute;right:0;font-size:12px}
+.mbody.txt .cta-mini{display:block;margin-top:20px;padding:12px 18px;border-radius:50px;background:var(--gold);color:#000;text-align:center;font-weight:800}
 .page{width:100%;max-width:680px;display:flex;flex-direction:column;align-items:center;gap:8px}
 .page span{font-size:12px;color:var(--gold);font-weight:600}
 .page img{width:100%;height:auto;border-radius:10px;border:1px solid var(--bd);background:#fff}
@@ -134,34 +138,14 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 </div>
 </div></section>
 
-<section class="spec"><div class="wrap">
+<section class="spec" id="specSection"><div class="wrap">
 <div class="st"><h2>حوزه‌های تخصصی</h2></div>
 <div class="cards">
-<a href="vakil-hoquqi.html" class="sc">
-  <i class="fa-solid fa-scale-balanced"></i>
-  <h3>دعاوی حقوقی</h3>
-  <span class="go">مشاهده ←</span>
-</a>
-<a href="vakil-khanevadeh.html" class="sc">
-  <i class="fa-solid fa-people-roof"></i>
-  <h3>دعاوی خانواده</h3>
-  <span class="go">مشاهده ←</span>
-</a>
-<a href="vakil-maleki.html" class="sc">
-  <i class="fa-solid fa-house-chimney"></i>
-  <h3>دعاوی ملکی</h3>
-  <span class="go">مشاهده ←</span>
-</a>
-<a href="vakil-keyfari.html" class="sc">
-  <i class="fa-solid fa-gavel"></i>
-  <h3>دعاوی کیفری</h3>
-  <span class="go">مشاهده ←</span>
-</a>
-<a href="vakil-ogaf.html" class="sc">
-  <i class="fa-solid fa-mosque"></i>
-  <h3>اوقاف و آستان قدس</h3>
-  <span class="go">مشاهده ←</span>
-</a>
+<a href="#m-hoquqi" class="sc"><i class="fa-solid fa-scale-balanced"></i><h3>دعاوی حقوقی</h3><span class="go">مشاهده ←</span></a>
+<a href="#m-khanevadeh" class="sc"><i class="fa-solid fa-people-roof"></i><h3>دعاوی خانواده</h3><span class="go">مشاهده ←</span></a>
+<a href="#m-maleki" class="sc"><i class="fa-solid fa-house-chimney"></i><h3>دعاوی ملکی</h3><span class="go">مشاهده ←</span></a>
+<a href="#m-keyfari" class="sc"><i class="fa-solid fa-gavel"></i><h3>دعاوی کیفری</h3><span class="go">مشاهده ←</span></a>
+<a href="#m-ogaf" class="sc"><i class="fa-solid fa-mosque"></i><h3>اوقاف و آستان قدس</h3><span class="go">مشاهده ←</span></a>
 </div>
 </div></section>
 
@@ -198,12 +182,129 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 <a href="https://t.me/Eghbali64" target="_blank" class="fab ft"><i class="fa-brands fa-telegram"></i></a>
 </div>
 
+<!-- مودال دادنامه -->
 <div id="docModal" class="modal">
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-file-signature"></i> دادنامه تغییر نام</h3><a href="#docSection" class="mclose">×</a></div>
 <div class="mbody">
 <div class="page"><span>صفحه ۱</span><img src="https://s6.uupload.ir/files/img_%DB%B2%DB%B0%DB%B2%DB%B6%DB%B1%DB%B2%DB%B1%DB%B8_%DB%B1%DB%B9%DB%B3%DB%B7%DB%B2%DB%B3_x66gk.jpg" referrerpolicy="no-referrer" alt="صفحه ۱"></div>
 <div class="page"><span>صفحه ۲</span><img src="https://s6.uupload.ir/files/img_%DB%B2%DB%B0%DB%B2%DB%B6%DB%B1%DB%B2%DB%B1%DB%B8_%DB%B1%DB%B9%DB%B3%DB%B8%DB%B3%DB%B9_micze.jpg" referrerpolicy="no-referrer" alt="صفحه ۲"></div>
+</div>
+</div>
+</div>
+
+<!-- مودال حقوقی -->
+<div id="m-hoquqi" class="modal">
+<div class="mbox">
+<div class="mhead"><h3><i class="fa-solid fa-scale-balanced"></i> وکیل حقوقی و تجاری در مشهد</h3><a href="#specSection" class="mclose">×</a></div>
+<div class="mbody txt">
+<p>خدمات تخصصی در دعاوی حقوقی، مطالبه وجه، حقوق شرکت‌ها و تنظیم و بررسی قراردادهای تجاری و پیمانکاری در مشهد، توسط عباس اقبالی مطلق، مدیر حقوقی شرکت فرآورده‌های سیمان شرق.</p>
+<h4>خدمات تخصصی</h4>
+<ul>
+<li>تنظیم و بررسی قراردادهای تجاری، پیمانکاری و صنعتی</li>
+<li>دعاوی مطالبه وجه و وصول مطالبات</li>
+<li>حقوق شرکت‌ها و مشاوره حقوقی به اشخاص حقوقی</li>
+<li>مدیریت ریسک‌های حقوقی قراردادها</li>
+<li>قراردادهای هوشمند و فناوری بلاک‌چین</li>
+</ul>
+<h4>سوالات متداول</h4>
+<ul>
+<li><b style="color:var(--gl)">چرا بررسی قرارداد قبل از امضا مهم است؟</b> بررسی دقیق مانع تعهدات مبهم و اختلافات آینده می‌شود.</li>
+<li><b style="color:var(--gl)">آیا مشاوره ماهانه برای شرکت‌ها دارید؟</b> بله، جهت پیشگیری از دعاوی و مدیریت ریسک حقوقی.</li>
+</ul>
+<a href="tel:09156522735" class="cta-mini"><i class="fa-solid fa-phone"></i> رزرو مشاوره: ۰۹۱۵۶۵۲۲۷۳۵</a>
+</div>
+</div>
+</div>
+
+<!-- مودال خانواده -->
+<div id="m-khanevadeh" class="modal">
+<div class="mbox">
+<div class="mhead"><h3><i class="fa-solid fa-people-roof"></i> وکیل خانواده در مشهد</h3><a href="#specSection" class="mclose">×</a></div>
+<div class="mbody txt">
+<p>دعاوی خانواده از حساس‌ترین پرونده‌های حقوقی هستند. عباس اقبالی مطلق، وکیل پایه‌یک دادگستری و عضو مرکز وکلای قوه قضاییه، با رویکردی دقیق و مصلحت‌محور، پرونده‌های خانواده را در مشهد پیگیری می‌کند.</p>
+<h4>خدمات تخصصی</h4>
+<ul>
+<li>طلاق توافقی و یک‌طرفه و گواهی عدم امکان سازش</li>
+<li>مطالبه مهریه و نفقه</li>
+<li>حضانت، ملاقات فرزند و تغییر حضانت</li>
+<li>تقسیم اموال مشترک، اجرت‌المثل و نحله</li>
+</ul>
+<h4>سوالات متداول</h4>
+<ul>
+<li><b style="color:var(--gl)">مراحل طلاق توافقی چیست؟</b> ثبت دادخواست، ارجاع به داوری، توافق بر مهریه و حضانت و صدور گواهی.</li>
+<li><b style="color:var(--gl)">حضانت فرزند با کیست؟</b> تا ۷ سالگی با مادر و پس از آن با پدر، مگر مصلحت کودک تصمیم دیگری اقتضا کند.</li>
+</ul>
+<a href="tel:09156522735" class="cta-mini"><i class="fa-solid fa-phone"></i> رزرو مشاوره محرمانه: ۰۹۱۵۶۵۲۲۷۳۵</a>
+</div>
+</div>
+</div>
+
+<!-- مودال ملکی -->
+<div id="m-maleki" class="modal">
+<div class="mbox">
+<div class="mhead"><h3><i class="fa-solid fa-house-chimney"></i> وکیل ملکی و موقوفات در مشهد</h3><a href="#specSection" class="mclose">×</a></div>
+<div class="mbody txt">
+<p>فعالیت تخصصی در دعاوی ملکی، املاک وقفی و اختلافات مرتبط با آستان قدس رضوی در مشهد.</p>
+<h4>خدمات تخصصی</h4>
+<ul>
+<li>اثبات وقوع بیع، الزام به تنظیم سند رسمی و اثبات مالکیت</li>
+<li>خلع ید، رفع تصرف عدوانی و مزاحمت ملکی</li>
+<li>دعاوی مرتبط با حقوق موقوفه و اراضی آستان قدس رضوی</li>
+<li>تنظیم و بررسی قراردادهای ملکی و مشاوره پیش از معامله</li>
+</ul>
+<h4>سوالات متداول</h4>
+<ul>
+<li><b style="color:var(--gl)">از کجا شروع کنم؟</b> بررسی مدارک مالکیت و قراردادها و انتخاب مسیر صحیح طرح دعوا.</li>
+<li><b style="color:var(--gl)">ویژگی پرونده‌های آستان قدس چیست؟</b> ماهیت وقفی و نیاز به بررسی سوابق ثبتی و رویه خاص قضایی.</li>
+</ul>
+<a href="tel:09156522735" class="cta-mini"><i class="fa-solid fa-phone"></i> رزرو مشاوره ملکی: ۰۹۱۵۶۵۲۲۷۳۵</a>
+</div>
+</div>
+</div>
+
+<!-- مودال کیفری -->
+<div id="m-keyfari" class="modal">
+<div class="mbox">
+<div class="mhead"><h3><i class="fa-solid fa-gavel"></i> وکیل کیفری در مشهد</h3><a href="#specSection" class="mclose">×</a></div>
+<div class="mbody txt">
+<p>دفاع تخصصی در پرونده‌های کیفری، مشاوره به متهم و شاکی و تنظیم لوایح دفاعیه در مراجع قضایی مشهد با رعایت کامل محرمانگی.</p>
+<h4>خدمات تخصصی</h4>
+<ul>
+<li>مشاوره در مراحل بازجویی و تحقیقات</li>
+<li>تنظیم لایحه دفاعیه و حضور در جلسات دادگاه</li>
+<li>طرح شکایت کیفری و پیگیری حقوق شاکی</li>
+<li>اعتراض به آراء و پیگیری در مراجع تجدیدنظر</li>
+</ul>
+<h4>سوالات متداول</h4>
+<ul>
+<li><b style="color:var(--gl)">چه زمانی مشورت کنیم؟</b> پیش از هر اظهارنظر یا امضای صورت‌جلسه، برای جلوگیری از اشتباهات پرهزینه.</li>
+<li><b style="color:var(--gl)">آیا اطلاعات محرمانه می‌ماند؟</b> بله، اصل محرمانگی به‌طور کامل رعایت می‌شود.</li>
+</ul>
+<a href="tel:09156522735" class="cta-mini"><i class="fa-solid fa-phone"></i> رزرو مشاوره فوری: ۰۹۱۵۶۵۲۲۷۳۵</a>
+</div>
+</div>
+</div>
+
+<!-- مودال اوقاف -->
+<div id="m-ogaf" class="modal">
+<div class="mbox">
+<div class="mhead"><h3><i class="fa-solid fa-mosque"></i> وکیل موقوفات و آستان قدس رضوی</h3><a href="#specSection" class="mclose">×</a></div>
+<div class="mbody txt">
+<p>وکالت و مشاوره تخصصی در دعاوی موقوفات، حقوق موقوفه و املاک و اراضی آستان قدس رضوی در مشهد، با پشتوانه پژوهش در مبانی فقهی و حقوقی موقوفات.</p>
+<h4>خدمات تخصصی</h4>
+<ul>
+<li>احیای حقوق موقوفه و اختلافات متولی و موقوفه</li>
+<li>دعاوی املاک و اراضی آستان قدس رضوی</li>
+<li>بررسی وقف‌نامه‌ها، سوابق ثبتی و واگذاری‌ها</li>
+<li>تنظیم لوایح تخصصی وقفی و مشاوره پیش از معامله</li>
+</ul>
+<h4>سوالات متداول</h4>
+<ul>
+<li><b style="color:var(--gl)">تفاوت با دعاوی ملکی عادی چیست؟</b> ماهیت وقفی و قوانین خاص، نیازمند بررسی دقیق وقف‌نامه و رویه قضایی است.</li>
+<li><b style="color:var(--gl)">قبل از معامله چه چیزی بررسی شود؟</b> وضعیت وقفی، شرایط واگذاری و محدودیت‌های قانونی ملک.</li>
+</ul>
+<a href="tel:09156522735" class="cta-mini"><i class="fa-solid fa-phone"></i> رزرو مشاوره تخصصی: ۰۹۱۵۶۵۲۲۷۳۵</a>
 </div>
 </div>
 </div>
