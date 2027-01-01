@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
 <title>عباس اقبالی مطلق | وکیل پایه‌یک دادگستری در مشهد</title>
 <meta name="description" content="عباس اقبالی مطلق، وکیل پایه‌یک دادگستری و مدیر حقوقی در مشهد؛ متخصص دعاوی ملکی، موقوفات و آستان قدس رضوی، خانواده، کیفری و قراردادها.">
 <link href="https://cdn.jsdelivr.net/gh/rastikerdar/gandom-font@latest/dist/font-face.css" rel="stylesheet">
@@ -13,7 +14,6 @@
 *{box-sizing:border-box;margin:0;padding:0;font-family:'Sahel',sans-serif;scroll-behavior:smooth}
 h1,h2,h3{font-family:'Gandom','Sahel',sans-serif}
 body{background:var(--bg);color:var(--tx);line-height:1.9;overflow-x:hidden}
-body:has(.chk:checked){overflow:hidden}
 a{text-decoration:none;color:inherit}
 .wrap{width:min(1000px,92%);margin:auto}
 header{padding:15px 0;text-align:center;border-bottom:1px solid var(--bd);background:rgba(5,5,5,.95);position:sticky;top:0;z-index:100}
@@ -53,10 +53,9 @@ header h2{font-size:19px;color:var(--gold)}
 .cb{display:inline-flex;align-items:center;gap:7px;padding:11px 20px;border-radius:50px;font-size:13.5px;font-weight:600;background:var(--bg);border:1px solid var(--bd);color:#fff}
 .cb i{font-size:17px;color:var(--gold)}
 
-/* ===== نظرات (طراحی ویژه) ===== */
+/* نظرات */
 .rev{padding:55px 0 65px;background:var(--bg);border-top:1px solid var(--bd)}
 .rev-wrap{max-width:640px;margin:0 auto}
-
 .rev-list{display:grid;gap:16px;margin-bottom:26px}
 .rev-card{position:relative;background:linear-gradient(145deg,#141414,#0b0b0b);border:1px solid var(--bd);border-radius:16px;padding:22px 20px 18px;overflow:hidden;transition:.3s}
 .rev-card::before{content:'';position:absolute;top:0;right:0;width:4px;height:100%;background:linear-gradient(180deg,var(--gold),rgba(212,175,55,.1))}
@@ -67,7 +66,6 @@ header h2{font-size:19px;color:var(--gold)}
 .rev-author{display:flex;align-items:center;gap:10px;padding-top:12px;border-top:1px dashed var(--bd)}
 .av{width:38px;height:38px;border-radius:50%;background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.45);display:grid;place-items:center;color:var(--gold);font-size:15px;flex-shrink:0}
 .rname{color:var(--gold);font-family:'Gandom',sans-serif;font-size:14.5px;font-weight:700}
-
 .rev-cta{background:var(--sf);border:1px solid var(--bd);border-right:4px solid var(--gold);border-radius:14px;padding:22px;text-align:center}
 .rev-cta p{color:#e0e0e0;font-size:13.5px;line-height:1.9;margin-bottom:16px}
 .rev-new{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:50px;background:var(--gold);color:#000;font-weight:800;font-size:14px;transition:.25s}
@@ -79,7 +77,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 .fp{background:var(--gold)}
 .ft{background:#0088cc;color:#fff}
 
-/* ===== مودال‌ها با CSS خالص ===== */
+/* مودال‌ها با CSS خالص */
 .chk{position:fixed;opacity:0;pointer-events:none;width:0;height:0}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9999;display:none;align-items:center;justify-content:center;padding:12px}
 #c-doc:checked ~ #docModal,
@@ -93,14 +91,15 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 .mhead{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--bd);background:var(--bg);flex-shrink:0}
 .mhead h3{color:var(--gold);font-size:14.5px;display:flex;gap:7px;margin:0}
 .mclose{width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);display:grid;place-items:center;font-size:19px;color:#fff;cursor:pointer}
-.mbody{flex:1;overflow-y:auto;padding:20px;background:#0a0a0a;color:#f5f5f5;font-size:14px;line-height:1.9;text-align:right}
-.mbody p{color:#f5f5f5;margin-bottom:10px}
-.mbody h4{color:var(--gold);font-family:'Gandom',sans-serif;font-size:16px;margin:16px 0 7px}
+.mbody{flex:1;min-height:0;overflow-y:auto;padding:20px;background:#0a0a0a;color:#f5f5f5 !important;font-size:14px;line-height:1.9;text-align:right;-webkit-overflow-scrolling:touch}
+.mbody p{color:#f5f5f5 !important;margin-bottom:10px}
+.mbody h4{color:var(--gold) !important;font-family:'Gandom',sans-serif;font-size:16px;margin:16px 0 7px}
 .mbody ul{list-style:none;margin:7px 0}
-.mbody li{padding-right:16px;position:relative;margin-bottom:6px;color:#f0f0f0}
+.mbody li{padding-right:16px;position:relative;margin-bottom:6px;color:#f0f0f0 !important}
 .mbody li::before{content:'⚖';color:var(--gold);position:absolute;right:0;font-size:11px;top:3px}
-.mbody b{color:var(--gl)}
-.mbody .cta-mini{display:block;margin-top:18px;padding:11px 16px;border-radius:50px;background:var(--gold);color:#000;text-align:center;font-weight:800}
+.mbody b{color:var(--gl) !important}
+.mbody span{color:inherit}
+.mbody .cta-mini{display:block;margin-top:18px;padding:11px 16px;border-radius:50px;background:var(--gold);color:#000 !important;text-align:center;font-weight:800}
 .mbody.img{display:flex;flex-direction:column;align-items:center;gap:14px}
 .mbody.img img{width:100%;max-width:600px;border-radius:10px;background:#fff}
 
@@ -115,7 +114,6 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </head>
 <body>
 
-<!-- کنترل پنجره‌ها -->
 <input type="checkbox" id="c-doc" class="chk">
 <input type="checkbox" id="c-hoquqi" class="chk">
 <input type="checkbox" id="c-khanevadeh" class="chk">
@@ -127,7 +125,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 <header><div class="wrap"><h2>⚖️ عباس اقبالی مطلق</h2></div></header>
 
 <section class="hero"><div class="wrap">
-<img src="https://s6.uupload.ir/files/img_20270101_131958_102_sscxc.jpg" class="pic" alt="عباس اقبالی مطلق وکیل مشهد">
+<img src="https://s6.uupload.ir/files/img_20270101_131958_102_sscxc.jpg" referrerpolicy="no-referrer" class="pic" alt="عباس اقبالی مطلق وکیل مشهد">
 <h1>عباس اقبالی مطلق</h1>
 <p>وکیل پایه‌یک دادگستری در مشهد | مدیر حقوقی | شاعر، نویسنده و پژوهشگر</p>
 <div class="exp">دارای سال‌ها سابقه کار در عرصه حقوقی و قضایی</div>
@@ -156,8 +154,8 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <div class="gal">
-<img src="https://s6.uupload.ir/files/seminar1_jsvnn.jpg" alt="سخنرانی عباس اقبالی مطلق">
-<img src="https://s6.uupload.ir/files/seminar2_tl9ie.jpg" alt="سمینار حقوقی عباس اقبالی مطلق">
+<img src="https://s6.uupload.ir/files/seminar1_jsvnn.jpg" referrerpolicy="no-referrer" alt="سخنرانی عباس اقبالی مطلق">
+<img src="https://s6.uupload.ir/files/seminar2_tl9ie.jpg" referrerpolicy="no-referrer" alt="سمینار حقوقی عباس اقبالی مطلق">
 </div>
 
 <div class="doc">
@@ -190,50 +188,33 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 </div></section>
 
-<!-- ===== بخش نظرات (طراحی شیک) ===== -->
 <section class="rev"><div class="wrap">
 <div class="st"><h2>نظرات موکلین</h2></div>
 <div class="rev-wrap">
-
-  <div class="rev-list">
-    <article class="rev-card">
-      <div class="rev-quote"><i class="fa-solid fa-quote-right"></i></div>
-      <div class="rev-stars">★★★★★</div>
-      <p class="rtext">مشاوره عالی بود، ممنون از شما</p>
-      <div class="rev-author">
-        <div class="av"><i class="fa-solid fa-user"></i></div>
-        <div class="rname">مرتضی موحدی</div>
-      </div>
-    </article>
-
-    <article class="rev-card">
-      <div class="rev-quote"><i class="fa-solid fa-quote-right"></i></div>
-      <div class="rev-stars">★★★★★</div>
-      <p class="rtext">وکیل عالی و درجه یک</p>
-      <div class="rev-author">
-        <div class="av"><i class="fa-solid fa-user"></i></div>
-        <div class="rname">رضا</div>
-      </div>
-    </article>
-
-    <article class="rev-card">
-      <div class="rev-quote"><i class="fa-solid fa-quote-right"></i></div>
-      <div class="rev-stars">★★★★★</div>
-      <p class="rtext">خیلی عالی بود</p>
-      <div class="rev-author">
-        <div class="av"><i class="fa-solid fa-user"></i></div>
-        <div class="rname">حسین زاده</div>
-      </div>
-    </article>
-  </div>
-
-  <div class="rev-cta">
-    <p>موکلین محترم می‌توانند تجربه همکاری خود را با دفتر وکالت به اشتراک بگذارند. با کلیک روی دکمه زیر، فرم ثبت نظر در یک صفحه جدید باز می‌شود؛ نام و متن نظر را وارد کرده و ارسال کنید.</p>
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfYYzGL5dOEdI5Lucvmb5SBl6Zy1lafsKZgTHlpmTXp4rSfRQ/viewform" target="_blank" rel="noopener" class="rev-new">
-      <i class="fa-solid fa-pen"></i> ثبت نظر جدید
-    </a>
-  </div>
-
+<div class="rev-list">
+<article class="rev-card">
+<div class="rev-quote"><i class="fa-solid fa-quote-right"></i></div>
+<div class="rev-stars">★★★★★</div>
+<p class="rtext">مشاوره عالی بود، ممنون از شما</p>
+<div class="rev-author"><div class="av"><i class="fa-solid fa-user"></i></div><div class="rname">مرتضی موحدی</div></div>
+</article>
+<article class="rev-card">
+<div class="rev-quote"><i class="fa-solid fa-quote-right"></i></div>
+<div class="rev-stars">★★★★★</div>
+<p class="rtext">وکیل عالی و درجه یک</p>
+<div class="rev-author"><div class="av"><i class="fa-solid fa-user"></i></div><div class="rname">رضا</div></div>
+</article>
+<article class="rev-card">
+<div class="rev-quote"><i class="fa-solid fa-quote-right"></i></div>
+<div class="rev-stars">★★★★★</div>
+<p class="rtext">خیلی عالی بود</p>
+<div class="rev-author"><div class="av"><i class="fa-solid fa-user"></i></div><div class="rname">حسین زاده</div></div>
+</article>
+</div>
+<div class="rev-cta">
+<p>موکلین محترم می‌توانند تجربه همکاری خود را با دفتر وکالت به اشتراک بگذارند. با کلیک روی دکمه زیر، فرم ثبت نظر در یک صفحه جدید باز می‌شود؛ نام و متن نظر را وارد کرده و ارسال کنید.</p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfYYzGL5dOEdI5Lucvmb5SBl6Zy1lafsKZgTHlpmTXp4rSfRQ/viewform" target="_blank" rel="noopener" class="rev-new"><i class="fa-solid fa-pen"></i> ثبت نظر جدید</a>
+</div>
 </div>
 </div></section>
 
@@ -249,8 +230,8 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-file-signature"></i> دادنامه تغییر نام</h3><label for="c-doc" class="mclose">×</label></div>
 <div class="mbody img">
-<img src="https://s6.uupload.ir/files/img_%DB%B2%DB%B0%DB%B2%DB%B6%DB%B1%DB%B2%DB%B1%DB%B8_%DB%B1%DB%B9%DB%B3%DB%B7%DB%B2%DB%B3_x66gk.jpg" alt="صفحه ۱">
-<img src="https://s6.uupload.ir/files/img_%DB%B2%DB%B0%DB%B2%DB%B6%DB%B1%DB%B2%DB%B1%DB%B8_%DB%B1%DB%B9%DB%B3%DB%B8%DB%B3%DB%B9_micze.jpg" alt="صفحه ۲">
+<img src="https://s6.uupload.ir/files/img_%DB%B2%DB%B0%DB%B2%DB%B6%DB%B1%DB%B2%DB%B1%DB%B8_%DB%B1%DB%B9%DB%B3%DB%B7%DB%B2%DB%B3_x66gk.jpg" referrerpolicy="no-referrer" alt="صفحه ۱">
+<img src="https://s6.uupload.ir/files/img_%DB%B2%DB%B0%DB%B2%DB%B6%DB%B1%DB%B2%DB%B1%DB%B8_%DB%B1%DB%B9%DB%B3%DB%B8%DB%B3%DB%B9_micze.jpg" referrerpolicy="no-referrer" alt="صفحه ۲">
 </div>
 </div>
 </div>
@@ -262,9 +243,17 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 <div class="mbody">
 <p>خدمات تخصصی در دعاوی حقوقی، مطالبه وجه، حقوق شرکت‌ها و تنظیم و بررسی قراردادهای تجاری و پیمانکاری در مشهد.</p>
 <h4>خدمات تخصصی</h4>
-<ul><li>دعاوی مطالبه وجه و وصول مطالبات</li><li>حقوق شرکت‌ها و مشاوره حقوقی</li><li>قبول و پیگیری دعاوی حقوقی و تجاری</li><li>مدیریت پرونده‌های حقوقی شرکت‌ها</li></ul>
+<ul>
+<li>دعاوی مطالبه وجه و وصول مطالبات</li>
+<li>حقوق شرکت‌ها و مشاوره حقوقی</li>
+<li>قبول و پیگیری دعاوی حقوقی و تجاری</li>
+<li>مدیریت پرونده‌های حقوقی شرکت‌ها</li>
+</ul>
 <h4>سوالات متداول</h4>
-<ul><li><b>مطالبه وجه چقدر طول می‌کشد؟</b> بسته به اسناد و مرجع رسیدگی متفاوت است.</li><li><b>مشاوره ماهانه برای شرکت‌ها دارید؟</b> بله، جهت پیشگیری از دعاوی.</li></ul>
+<ul>
+<li><b>مطالبه وجه چقدر طول می‌کشد؟</b> بسته به اسناد و مرجع رسیدگی متفاوت است.</li>
+<li><b>مشاوره ماهانه برای شرکت‌ها دارید؟</b> بله، جهت پیشگیری از دعاوی.</li>
+</ul>
 <a href="tel:09156522735" class="cta-mini">رزرو مشاوره: ۰۹۱۵۶۵۲۲۷۳۵</a>
 </div>
 </div>
@@ -277,9 +266,17 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 <div class="mbody">
 <p>دعاوی خانواده از حساس‌ترین پرونده‌های حقوقی هستند و با رویکردی دقیق و مصلحت‌محور پیگیری می‌شوند.</p>
 <h4>خدمات تخصصی</h4>
-<ul><li>طلاق توافقی و یک‌طرفه</li><li>مطالبه مهریه و نفقه</li><li>حضانت و ملاقات فرزند</li><li>تقسیم اموال مشترک</li></ul>
+<ul>
+<li>طلاق توافقی و یک‌طرفه</li>
+<li>مطالبه مهریه و نفقه</li>
+<li>حضانت و ملاقات فرزند</li>
+<li>تقسیم اموال مشترک</li>
+</ul>
 <h4>سوالات متداول</h4>
-<ul><li><b>مراحل طلاق توافقی چیست؟</b> ثبت دادخواست، داوری، توافق و صدور گواهی.</li><li><b>حضانت با کیست؟</b> تا ۷ سالگی با مادر و پس از آن با پدر، مگر مصلحت کودک.</li></ul>
+<ul>
+<li><b>مراحل طلاق توافقی چیست؟</b> ثبت دادخواست، داوری، توافق و صدور گواهی.</li>
+<li><b>حضانت با کیست؟</b> تا ۷ سالگی با مادر و پس از آن با پدر، مگر مصلحت کودک.</li>
+</ul>
 <a href="tel:09156522735" class="cta-mini">رزرو مشاوره محرمانه: ۰۹۱۵۶۵۲۲۷۳۵</a>
 </div>
 </div>
@@ -292,9 +289,17 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 <div class="mbody">
 <p>فعالیت تخصصی در دعاوی ملکی، املاک وقفی و اختلافات مرتبط با آستان قدس رضوی در مشهد.</p>
 <h4>خدمات تخصصی</h4>
-<ul><li>اثبات وقوع بیع و الزام به تنظیم سند</li><li>خلع ید و رفع تصرف عدوانی</li><li>دعاوی موقوفه و اراضی آستان قدس</li><li>قراردادهای ملکی و مشاوره پیش از معامله</li></ul>
+<ul>
+<li>اثبات وقوع بیع و الزام به تنظیم سند</li>
+<li>خلع ید و رفع تصرف عدوانی</li>
+<li>دعاوی موقوفه و اراضی آستان قدس</li>
+<li>قراردادهای ملکی و مشاوره پیش از معامله</li>
+</ul>
 <h4>سوالات متداول</h4>
-<ul><li><b>از کجا شروع کنم؟</b> بررسی مدارک و انتخاب مسیر صحیح دعوا.</li><li><b>ویژگی پرونده‌های آستان قدس چیست؟</b> ماهیت وقفی و نیاز به بررسی سوابق ثبتی.</li></ul>
+<ul>
+<li><b>از کجا شروع کنم؟</b> بررسی مدارک و انتخاب مسیر صحیح دعوا.</li>
+<li><b>ویژگی پرونده‌های آستان قدس چیست؟</b> ماهیت وقفی و نیاز به بررسی سوابق ثبتی.</li>
+</ul>
 <a href="tel:09156522735" class="cta-mini">رزرو مشاوره ملکی: ۰۹۱۵۶۵۲۲۷۳۵</a>
 </div>
 </div>
@@ -307,9 +312,17 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 <div class="mbody">
 <p>دفاع تخصصی در پرونده‌های کیفری با رعایت کامل محرمانگی.</p>
 <h4>خدمات تخصصی</h4>
-<ul><li>مشاوره در مراحل بازجویی</li><li>تنظیم لایحه دفاعیه</li><li>طرح شکایت کیفری</li><li>اعتراض به آراء</li></ul>
+<ul>
+<li>مشاوره در مراحل بازجویی</li>
+<li>تنظیم لایحه دفاعیه</li>
+<li>طرح شکایت کیفری</li>
+<li>اعتراض به آراء</li>
+</ul>
 <h4>سوالات متداول</h4>
-<ul><li><b>چه زمانی مشورت کنیم؟</b> پیش از هر اظهارنظر یا امضای صورت‌جلسه.</li><li><b>اطلاعات محرمانه می‌ماند؟</b> بله.</li></ul>
+<ul>
+<li><b>چه زمانی مشورت کنیم؟</b> پیش از هر اظهارنظر یا امضای صورت‌جلسه.</li>
+<li><b>اطلاعات محرمانه می‌ماند؟</b> بله.</li>
+</ul>
 <a href="tel:09156522735" class="cta-mini">رزرو مشاوره فوری: ۰۹۱۵۶۵۲۲۷۳۵</a>
 </div>
 </div>
@@ -322,9 +335,17 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 <div class="mbody">
 <p>وکالت و مشاوره تخصصی در دعاوی موقوفات و اراضی آستان قدس رضوی در مشهد.</p>
 <h4>خدمات تخصصی</h4>
-<ul><li>احیای حقوق موقوفه</li><li>دعاوی املاک آستان قدس</li><li>بررسی وقف‌نامه‌ها</li><li>مشاوره پیش از معامله</li></ul>
+<ul>
+<li>احیای حقوق موقوفه</li>
+<li>دعاوی املاک آستان قدس</li>
+<li>بررسی وقف‌نامه‌ها</li>
+<li>مشاوره پیش از معامله</li>
+</ul>
 <h4>سوالات متداول</h4>
-<ul><li><b>تفاوت با ملکی عادی؟</b> ماهیت وقفی و قوانین خاص.</li><li><b>قبل از معامله چه بررسی شود؟</b> وضعیت وقفی و محدودیت‌ها.</li></ul>
+<ul>
+<li><b>تفاوت با ملکی عادی؟</b> ماهیت وقفی و قوانین خاص.</li>
+<li><b>قبل از معامله چه بررسی شود؟</b> وضعیت وقفی و محدودیت‌ها.</li>
+</ul>
 <a href="tel:09156522735" class="cta-mini">رزرو مشاوره تخصصی: ۰۹۱۵۶۵۲۲۷۳۵</a>
 </div>
 </div>
@@ -333,4 +354,4 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 <!-- مودال قراردادها -->
 <div id="m-gharardad" class="modal">
 <div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-file-con
+<div class="mhead"><h3><i class="f
