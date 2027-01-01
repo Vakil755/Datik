@@ -54,15 +54,15 @@ header h2{font-size:19px;color:var(--gold)}
 
 /* بخش نظرات */
 .rev{padding:50px 0 60px;background:var(--bg);border-top:1px solid var(--bd)}
-.rbox{max-width:580px;margin:0 auto;background:var(--sf);padding:25px 22px;border-radius:15px;border:1px solid var(--bd);border-right:4px solid var(--gold)}
-.rbox>p{color:var(--mt);font-size:13.5px;text-align:center;line-height:1.9;margin-bottom:20px}
-.fg{margin-bottom:16px;text-align:right}
-.fg label{display:block;margin-bottom:7px;font-size:13.5px;color:var(--gold);font-weight:600}
-.fg input,.fg textarea{width:100%;padding:11px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font-size:14px;font-family:inherit}
-.fg textarea{min-height:110px;resize:vertical}
-.rev-btn{width:100%;justify-content:center;background:var(--gold);color:#000;border:none;font-weight:800;cursor:pointer;padding:13px 20px;border-radius:50px;font-size:14px;display:inline-flex;align-items:center;gap:7px;font-family:inherit}
-.rev-status{display:none;margin-top:12px;padding:11px 13px;border-radius:10px;font-size:13px;text-align:center;line-height:1.7;border:1px solid var(--gold);background:rgba(212,175,55,.1);color:var(--gl)}
-.rev-status a{color:var(--gold);text-decoration:underline}
+.rev-wrap{max-width:640px;margin:0 auto}
+.rev-top{background:var(--sf);border:1px solid var(--bd);border-right:4px solid var(--gold);border-radius:14px;padding:22px;text-align:center;margin-bottom:22px}
+.rev-top p{color:#e6e6e6;font-size:13.5px;line-height:1.9;margin-bottom:16px}
+.rev-new{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:50px;background:var(--gold);color:#000;font-weight:800;font-size:14px;border:none;cursor:pointer;font-family:inherit}
+.rev-list{display:grid;gap:14px}
+.rev-card{background:var(--sf);border:1px solid var(--bd);border-right:4px solid var(--gold);border-radius:12px;padding:18px 20px}
+.rev-card .rname{color:var(--gold);font-weight:700;font-size:14.5px;margin-bottom:5px}
+.rev-card .rtext{color:#f0f0f0;font-size:14px;line-height:1.9;white-space:pre-line}
+.rev-empty{text-align:center;color:var(--mt);font-size:13.5px;padding:15px}
 
 footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-top:1px solid var(--bd)}
 .fabs{position:fixed;bottom:20px;left:18px;display:flex;flex-direction:column;gap:10px;z-index:100}
@@ -76,12 +76,14 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 .mbox{background:var(--sf);border:2px solid var(--gold);border-radius:16px;width:min(740px,96%);height:88vh;display:flex;flex-direction:column;overflow:hidden}
 .mhead{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--bd);background:var(--bg)}
 .mhead h3{color:var(--gold);font-size:14.5px;display:flex;gap:7px}
-.mclose{width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);display:grid;place-items:center;font-size:19px;color:var(--tx);background:none;cursor:pointer;font-family:inherit}
-.mbody{padding:20px;overflow-y:auto;background:#0a0a0a;color:var(--mt);font-size:14px;line-height:1.9;text-align:justify}
-.mbody h4{color:var(--gold);font-family:'Gandom',sans-serif;font-size:16px;margin:16px 0 7px}
+.mclose{width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);display:grid;place-items:center;font-size:19px;color:#fff;background:none;cursor:pointer;font-family:inherit}
+.mbody{padding:20px;overflow-y:auto;background:#0a0a0a;color:#f5f5f5 !important;font-size:14px;line-height:1.9;text-align:justify}
+.mbody p{color:#f5f5f5 !important}
+.mbody h4{color:var(--gold) !important;font-family:'Gandom',sans-serif;font-size:16px;margin:16px 0 7px}
 .mbody ul{list-style:none;margin:7px 0}
-.mbody li{padding-right:16px;position:relative;margin-bottom:6px}
+.mbody li{padding-right:16px;position:relative;margin-bottom:6px;color:#f0f0f0 !important}
 .mbody li::before{content:'⚖';color:var(--gold);position:absolute;right:0;font-size:11px}
+.mbody b{color:var(--gl)}
 .mbody .cta-mini{display:block;margin-top:18px;padding:11px 16px;border-radius:50px;background:var(--gold);color:#000;text-align:center;font-weight:800}
 .mbody.img{display:flex;flex-direction:column;align-items:center;gap:14px}
 .mbody.img img{width:100%;max-width:600px;border-radius:10px;background:#fff}
@@ -163,20 +165,22 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 </div></section>
 
+<!-- بخش نظرات: دکمه به فرم جدید + نمایش از شیت -->
 <section class="rev"><div class="wrap">
-<div class="st"><h2>ارسال نظر و تجربه موکلین</h2></div>
-<div class="rbox">
-<p>موکلین محترم می‌توانند تجربه همکاری خود را از طریق فرم زیر ارسال کنند؛ پس از بررسی، نظر شما با احترام در همین صفحه منتشر خواهد شد. لطفاً از نوشتن نام کامل یا جزئیات محرمانه پرونده خودداری فرمایید.</p>
-<div class="fg">
-<label>نام و نام خانوادگی</label>
-<input type="text" id="revName" placeholder="نام شما...">
-</div>
-<div class="fg">
-<label>متن نظر یا تجربه شما</label>
-<textarea id="revMsg" placeholder="نظر خود را بنویسید..."></textarea>
-</div>
-<button type="button" id="revBtn" class="rev-btn"><i class="fa-solid fa-paper-plane"></i> ارسال نظر</button>
-<div id="revStatus" class="rev-status"></div>
+<div class="st"><h2>نظرات موکلین</h2></div>
+<div class="rev-wrap">
+
+  <div class="rev-top">
+    <p>موکلین محترم می‌توانند تجربه همکاری خود را با دفتر وکالت به اشتراک بگذارند. با کلیک روی دکمه زیر، فرم ثبت نظر در یک صفحه جدید باز می‌شود؛ نام و متن نظر را وارد کرده و ارسال کنید. نظر شما پس از ثبت، در همین صفحه نمایش داده خواهد شد.</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfYYzGL5dOEdI5Lucvmb5SBl6Zy1lafsKZgTHlpmTXp4rSfRQ/viewform" target="_blank" rel="noopener" class="rev-new">
+      <i class="fa-solid fa-pen"></i> ثبت نظر جدید
+    </a>
+  </div>
+
+  <div id="revList" class="rev-list">
+    <div class="rev-empty">در حال بارگذاری نظرات...</div>
+  </div>
+
 </div>
 </div></section>
 
@@ -187,7 +191,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 <a href="https://t.me/Eghbali64" target="_blank" class="fab ft"><i class="fa-brands fa-telegram"></i></a>
 </div>
 
-<!-- مودال‌ها -->
+<!-- مودال دادنامه -->
 <div id="docModal" class="modal">
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-file-signature"></i> دادنامه تغییر نام</h3><button class="mclose" data-close>×</button></div>
@@ -198,6 +202,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 </div>
 
+<!-- مودال حقوقی -->
 <div id="m-hoquqi" class="modal">
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-scale-balanced"></i> وکیل حقوقی و تجاری در مشهد</h3><button class="mclose" data-close>×</button></div>
@@ -212,6 +217,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 </div>
 
+<!-- مودال خانواده -->
 <div id="m-khanevadeh" class="modal">
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-people-roof"></i> وکیل خانواده در مشهد</h3><button class="mclose" data-close>×</button></div>
@@ -226,6 +232,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 </div>
 
+<!-- مودال ملکی -->
 <div id="m-maleki" class="modal">
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-house-chimney"></i> وکیل ملکی و موقوفات در مشهد</h3><button class="mclose" data-close>×</button></div>
@@ -240,6 +247,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 </div>
 
+<!-- مودال کیفری -->
 <div id="m-keyfari" class="modal">
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-gavel"></i> وکیل کیفری در مشهد</h3><button class="mclose" data-close>×</button></div>
@@ -254,6 +262,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 </div>
 
+<!-- مودال اوقاف -->
 <div id="m-ogaf" class="modal">
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-mosque"></i> وکیل موقوفات و آستان قدس رضوی</h3><button class="mclose" data-close>×</button></div>
@@ -268,6 +277,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 </div>
 
+<!-- مودال قراردادها -->
 <div id="m-gharardad" class="modal">
 <div class="mbox">
 <div class="mhead"><h3><i class="fa-solid fa-file-contract"></i> وکیل قراردادها در مشهد</h3><button class="mclose" data-close>×</button></div>
@@ -283,7 +293,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <script>
-// باز و بسته کردن پنجره‌ها
+// باز و بسته کردن مودال‌ها
 document.querySelectorAll('[data-open]').forEach(function(btn){
   btn.addEventListener('click', function(e){
     e.preventDefault();
@@ -303,33 +313,31 @@ document.querySelectorAll('[data-close]').forEach(function(btn){
   });
 });
 
-// ارسال نظر: باز کردن جیمیل در تب جدید (بدون پریدن صفحه)
-document.getElementById('revBtn').addEventListener('click', function(e){
-  e.preventDefault();
-  var name = document.getElementById('revName').value.trim();
-  var msg  = document.getElementById('revMsg').value.trim();
-  var st   = document.getElementById('revStatus');
-  st.style.display = 'block';
-
-  if(!name || !msg){
-    st.innerHTML = 'لطفاً نام و متن نظر را وارد کنید.';
+// دریافت و نمایش نظرات از گوگل شیت
+function esc(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+window.showComments = function(data){
+  var box = document.getElementById('revList');
+  if(!box) return;
+  if(!data || !data.table || !data.table.rows || data.table.rows.length === 0){
+    box.innerHTML = '<div class="rev-empty">هنوز نظری ثبت نشده است. اولین نفر باشید!</div>';
     return;
   }
-
-  var to  = 'abbaseghbali64@gmail.com';
-  var sub = 'نظر جدید از سایت وکالت - ' + name;
-  var body = 'نام: ' + name + '\n\nمتن نظر:\n' + msg;
-
-  var gmail = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to) +
-              '&su=' + encodeURIComponent(sub) +
-              '&body=' + encodeURIComponent(body);
-  var mailto = 'mailto:' + to + '?subject=' + encodeURIComponent(sub) + '&body=' + encodeURIComponent(body);
-
-  window.open(gmail, '_blank');
-
-  st.innerHTML = '📧 پنجره ارسال ایمیل در تب جدید باز شد؛ پس از ورود به جیمیل، دکمه «ارسال» را بزنید.<br>اگر باز نشد: <a href="' + mailto + '">ارسال با برنامه ایمیل گوشی</a>';
-});
-</script>
-
-</body>
-</html>
+  var cols = data.table.cols || [];
+  var nameIdx = 1, textIdx = 2;
+  for(var i=0; i<cols.length; i++){
+    var lbl = (cols[i].label || '') + ' ' + (cols[i].id || '');
+    if(lbl.indexOf('نام') !== -1) nameIdx = i;
+    if(lbl.indexOf('نظر') !== -1) textIdx = i;
+  }
+  var rows = data.table.rows.slice().reverse();
+  var html = '';
+  rows.forEach(function(row){
+    var name = row.c[nameIdx] && row.c[nameIdx].v ? row.c[nameIdx].v : 'موکل محترم';
+    var text = row.c[textIdx] && row.c[textIdx].v ? row.c[textIdx].v : '';
+    if(!text) return;
+    html += '<div class="rev-card">' +
+              '<div class="rname"><i class="fa-solid fa-user"></i> ' + esc(name) + '</div>' +
+              '<div class="rtext">' + esc(text) + '</div>' +
+       
