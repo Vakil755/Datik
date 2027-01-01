@@ -13,6 +13,7 @@
 *{box-sizing:border-box;margin:0;padding:0;font-family:'Sahel',sans-serif;scroll-behavior:smooth}
 h1,h2,h3{font-family:'Gandom','Sahel',sans-serif}
 body{background:var(--bg);color:var(--tx);line-height:1.9;overflow-x:hidden}
+body.no-scroll{overflow:hidden}
 a{text-decoration:none;color:inherit}
 .wrap{width:min(1000px,92%);margin:auto}
 header{padding:15px 0;text-align:center;border-bottom:1px solid var(--bd);background:rgba(5,5,5,.95);position:sticky;top:0;z-index:100}
@@ -38,26 +39,26 @@ header h2{font-size:19px;color:var(--gold)}
 .doc{margin-top:22px;background:var(--bg);padding:18px 22px;border-radius:12px;border:1px solid var(--bd);border-right:4px solid var(--gold);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .di{display:flex;align-items:center;gap:12px}
 .di i{font-size:30px;color:var(--gold)}
-.di h4{font-size:15px}
+.di h4{font-size:15px;color:#fff}
 .di p{font-size:12.5px;color:var(--mt)}
 .dbtn{display:inline-flex;align-items:center;gap:7px;padding:11px 22px;border-radius:50px;background:var(--gold);color:#000;font-size:13.5px;font-weight:800;cursor:pointer;border:none;font-family:inherit}
 .spec{padding:55px 0}
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:680px;margin:0 auto}
-.sc{background:var(--sf);padding:14px 8px;border-radius:12px;text-align:center;border:1px solid var(--bd);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;aspect-ratio:1/1}
+.sc{width:100%;appearance:none;-webkit-appearance:none;background:var(--sf);color:var(--tx);font-family:inherit;font-size:14px;line-height:1.6;padding:12px 8px;border-radius:12px;text-align:center;border:1px solid var(--bd);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;aspect-ratio:1/1;min-height:130px}
 .sc i{font-size:28px;color:var(--gold);margin-bottom:8px}
-.sc h3{font-size:14px;font-weight:600;line-height:1.5}
+.sc h3{font-size:14px;font-weight:600;color:#fff}
 .sc .go{font-size:10.5px;color:var(--gold);margin-top:6px}
 .contact{padding:55px 0;text-align:center;background:var(--sf);border-top:1px solid var(--bd)}
 .cl{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:25px}
-.cb{display:inline-flex;align-items:center;gap:7px;padding:11px 20px;border-radius:50px;font-size:13.5px;font-weight:600;background:var(--bg);border:1px solid var(--bd)}
+.cb{display:inline-flex;align-items:center;gap:7px;padding:11px 20px;border-radius:50px;font-size:13.5px;font-weight:600;background:var(--bg);border:1px solid var(--bd);color:#fff}
 .cb i{font-size:17px;color:var(--gold)}
 
-/* بخش نظرات */
+/* نظرات */
 .rev{padding:50px 0 60px;background:var(--bg);border-top:1px solid var(--bd)}
 .rev-wrap{max-width:640px;margin:0 auto}
 .rev-top{background:var(--sf);border:1px solid var(--bd);border-right:4px solid var(--gold);border-radius:14px;padding:22px;text-align:center;margin-bottom:22px}
 .rev-top p{color:#e6e6e6;font-size:13.5px;line-height:1.9;margin-bottom:16px}
-.rev-new{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:50px;background:var(--gold);color:#000;font-weight:800;font-size:14px;border:none;cursor:pointer;font-family:inherit}
+.rev-new{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:50px;background:var(--gold);color:#000;font-weight:800;font-size:14px}
 .rev-list{display:grid;gap:14px}
 .rev-card{background:var(--sf);border:1px solid var(--bd);border-right:4px solid var(--gold);border-radius:12px;padding:18px 20px}
 .rev-card .rname{color:var(--gold);font-weight:700;font-size:14.5px;margin-bottom:5px}
@@ -73,16 +74,16 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 /* مودال‌ها */
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9999;display:none;align-items:center;justify-content:center;padding:12px}
 .modal.open{display:flex}
-.mbox{background:var(--sf);border:2px solid var(--gold);border-radius:16px;width:min(740px,96%);height:88vh;display:flex;flex-direction:column;overflow:hidden}
-.mhead{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--bd);background:var(--bg)}
-.mhead h3{color:var(--gold);font-size:14.5px;display:flex;gap:7px}
+.mbox{background:var(--sf);border:2px solid var(--gold);border-radius:16px;width:min(740px,96%);height:88vh;max-height:88vh;display:flex;flex-direction:column;overflow:hidden}
+.mhead{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--bd);background:var(--bg);flex-shrink:0}
+.mhead h3{color:var(--gold);font-size:14.5px;display:flex;gap:7px;margin:0}
 .mclose{width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);display:grid;place-items:center;font-size:19px;color:#fff;background:none;cursor:pointer;font-family:inherit}
-.mbody{padding:20px;overflow-y:auto;background:#0a0a0a;color:#f5f5f5 !important;font-size:14px;line-height:1.9;text-align:justify}
-.mbody p{color:#f5f5f5 !important}
+.mbody{flex:1;min-height:0;overflow-y:auto;padding:20px;background:#0a0a0a;color:#f5f5f5 !important;font-size:14px;line-height:1.9;text-align:right}
+.mbody p{color:#f5f5f5 !important;margin-bottom:10px}
 .mbody h4{color:var(--gold) !important;font-family:'Gandom',sans-serif;font-size:16px;margin:16px 0 7px}
 .mbody ul{list-style:none;margin:7px 0}
 .mbody li{padding-right:16px;position:relative;margin-bottom:6px;color:#f0f0f0 !important}
-.mbody li::before{content:'⚖';color:var(--gold);position:absolute;right:0;font-size:11px}
+.mbody li::before{content:'⚖';color:var(--gold);position:absolute;right:0;font-size:11px;top:3px}
 .mbody b{color:var(--gl)}
 .mbody .cta-mini{display:block;margin-top:18px;padding:11px 16px;border-radius:50px;background:var(--gold);color:#000;text-align:center;font-weight:800}
 .mbody.img{display:flex;flex-direction:column;align-items:center;gap:14px}
@@ -93,7 +94,7 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 .doc{flex-direction:column;text-align:center}.di{flex-direction:column}
 .dbtn{width:100%;justify-content:center}
 .cl{flex-direction:column}.cb{justify-content:center}
-.mbox{height:90vh}
+.mbox{height:90vh;max-height:90vh}
 }
 </style>
 </head>
@@ -137,19 +138,19 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 
 <div class="doc">
 <div class="di"><i class="fa-solid fa-file-signature"></i><div><h4>دادنامه تغییر نام</h4><p>برای مشاهده صفحات دادنامه کلیک کنید</p></div></div>
-<button class="dbtn" data-open="docModal"><i class="fa-solid fa-eye"></i> مشاهده دادنامه</button>
+<button class="dbtn" onclick="openModal('docModal')"><i class="fa-solid fa-eye"></i> مشاهده دادنامه</button>
 </div>
 </div></section>
 
 <section class="spec"><div class="wrap">
 <div class="st"><h2>حوزه‌های تخصصی در مشهد</h2></div>
 <div class="cards">
-<button class="sc" data-open="m-hoquqi"><i class="fa-solid fa-scale-balanced"></i><h3>دعاوی حقوقی</h3><span class="go">مشاهده ←</span></button>
-<button class="sc" data-open="m-khanevadeh"><i class="fa-solid fa-people-roof"></i><h3>دعاوی خانواده</h3><span class="go">مشاهده ←</span></button>
-<button class="sc" data-open="m-maleki"><i class="fa-solid fa-house-chimney"></i><h3>دعاوی ملکی</h3><span class="go">مشاهده ←</span></button>
-<button class="sc" data-open="m-keyfari"><i class="fa-solid fa-gavel"></i><h3>دعاوی کیفری</h3><span class="go">مشاهده ←</span></button>
-<button class="sc" data-open="m-ogaf"><i class="fa-solid fa-mosque"></i><h3>اوقاف و آستان قدس</h3><span class="go">مشاهده ←</span></button>
-<button class="sc" data-open="m-gharardad"><i class="fa-solid fa-file-contract"></i><h3>قراردادها</h3><span class="go">مشاهده ←</span></button>
+<button class="sc" onclick="openModal('m-hoquqi')"><i class="fa-solid fa-scale-balanced"></i><h3>دعاوی حقوقی</h3><span class="go">مشاهده ←</span></button>
+<button class="sc" onclick="openModal('m-khanevadeh')"><i class="fa-solid fa-people-roof"></i><h3>دعاوی خانواده</h3><span class="go">مشاهده ←</span></button>
+<button class="sc" onclick="openModal('m-maleki')"><i class="fa-solid fa-house-chimney"></i><h3>دعاوی ملکی</h3><span class="go">مشاهده ←</span></button>
+<button class="sc" onclick="openModal('m-keyfari')"><i class="fa-solid fa-gavel"></i><h3>دعاوی کیفری</h3><span class="go">مشاهده ←</span></button>
+<button class="sc" onclick="openModal('m-ogaf')"><i class="fa-solid fa-mosque"></i><h3>اوقاف و آستان قدس</h3><span class="go">مشاهده ←</span></button>
+<button class="sc" onclick="openModal('m-gharardad')"><i class="fa-solid fa-file-contract"></i><h3>قراردادها</h3><span class="go">مشاهده ←</span></button>
 </div>
 </div></section>
 
@@ -165,22 +166,18 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 </div></section>
 
-<!-- بخش نظرات: دکمه به فرم جدید + نمایش از شیت -->
 <section class="rev"><div class="wrap">
 <div class="st"><h2>نظرات موکلین</h2></div>
 <div class="rev-wrap">
-
   <div class="rev-top">
     <p>موکلین محترم می‌توانند تجربه همکاری خود را با دفتر وکالت به اشتراک بگذارند. با کلیک روی دکمه زیر، فرم ثبت نظر در یک صفحه جدید باز می‌شود؛ نام و متن نظر را وارد کرده و ارسال کنید. نظر شما پس از ثبت، در همین صفحه نمایش داده خواهد شد.</p>
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSfYYzGL5dOEdI5Lucvmb5SBl6Zy1lafsKZgTHlpmTXp4rSfRQ/viewform" target="_blank" rel="noopener" class="rev-new">
       <i class="fa-solid fa-pen"></i> ثبت نظر جدید
     </a>
   </div>
-
   <div id="revList" class="rev-list">
     <div class="rev-empty">در حال بارگذاری نظرات...</div>
   </div>
-
 </div>
 </div></section>
 
@@ -192,9 +189,9 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <!-- مودال دادنامه -->
-<div id="docModal" class="modal">
+<div id="docModal" class="modal" onclick="if(event.target===this) closeModal(this)">
 <div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-file-signature"></i> دادنامه تغییر نام</h3><button class="mclose" data-close>×</button></div>
+<div class="mhead"><h3><i class="fa-solid fa-file-signature"></i> دادنامه تغییر نام</h3><button class="mclose" onclick="closeModal(this)">×</button></div>
 <div class="mbody img">
 <img src="https://s6.uupload.ir/files/img_%DB%B2%DB%B0%DB%B2%DB%B6%DB%B1%DB%B2%DB%B1%DB%B8_%DB%B1%DB%B9%DB%B3%DB%B7%DB%B2%DB%B3_x66gk.jpg" alt="صفحه ۱">
 <img src="https://s6.uupload.ir/files/img_%DB%B2%DB%B0%DB%B2%DB%B6%DB%B1%DB%B2%DB%B1%DB%B8_%DB%B1%DB%B9%DB%B3%DB%B8%DB%B3%DB%B9_micze.jpg" alt="صفحه ۲">
@@ -203,9 +200,9 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <!-- مودال حقوقی -->
-<div id="m-hoquqi" class="modal">
+<div id="m-hoquqi" class="modal" onclick="if(event.target===this) closeModal(this)">
 <div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-scale-balanced"></i> وکیل حقوقی و تجاری در مشهد</h3><button class="mclose" data-close>×</button></div>
+<div class="mhead"><h3><i class="fa-solid fa-scale-balanced"></i> وکیل حقوقی و تجاری در مشهد</h3><button class="mclose" onclick="closeModal(this)">×</button></div>
 <div class="mbody">
 <p>خدمات تخصصی در دعاوی حقوقی، مطالبه وجه، حقوق شرکت‌ها و تنظیم و بررسی قراردادهای تجاری و پیمانکاری در مشهد.</p>
 <h4>خدمات تخصصی</h4>
@@ -218,9 +215,9 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <!-- مودال خانواده -->
-<div id="m-khanevadeh" class="modal">
+<div id="m-khanevadeh" class="modal" onclick="if(event.target===this) closeModal(this)">
 <div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-people-roof"></i> وکیل خانواده در مشهد</h3><button class="mclose" data-close>×</button></div>
+<div class="mhead"><h3><i class="fa-solid fa-people-roof"></i> وکیل خانواده در مشهد</h3><button class="mclose" onclick="closeModal(this)">×</button></div>
 <div class="mbody">
 <p>دعاوی خانواده از حساس‌ترین پرونده‌های حقوقی هستند و با رویکردی دقیق و مصلحت‌محور پیگیری می‌شوند.</p>
 <h4>خدمات تخصصی</h4>
@@ -233,9 +230,9 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <!-- مودال ملکی -->
-<div id="m-maleki" class="modal">
+<div id="m-maleki" class="modal" onclick="if(event.target===this) closeModal(this)">
 <div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-house-chimney"></i> وکیل ملکی و موقوفات در مشهد</h3><button class="mclose" data-close>×</button></div>
+<div class="mhead"><h3><i class="fa-solid fa-house-chimney"></i> وکیل ملکی و موقوفات در مشهد</h3><button class="mclose" onclick="closeModal(this)">×</button></div>
 <div class="mbody">
 <p>فعالیت تخصصی در دعاوی ملکی، املاک وقفی و اختلافات مرتبط با آستان قدس رضوی در مشهد.</p>
 <h4>خدمات تخصصی</h4>
@@ -248,9 +245,9 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <!-- مودال کیفری -->
-<div id="m-keyfari" class="modal">
+<div id="m-keyfari" class="modal" onclick="if(event.target===this) closeModal(this)">
 <div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-gavel"></i> وکیل کیفری در مشهد</h3><button class="mclose" data-close>×</button></div>
+<div class="mhead"><h3><i class="fa-solid fa-gavel"></i> وکیل کیفری در مشهد</h3><button class="mclose" onclick="closeModal(this)">×</button></div>
 <div class="mbody">
 <p>دفاع تخصصی در پرونده‌های کیفری با رعایت کامل محرمانگی.</p>
 <h4>خدمات تخصصی</h4>
@@ -263,9 +260,9 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <!-- مودال اوقاف -->
-<div id="m-ogaf" class="modal">
+<div id="m-ogaf" class="modal" onclick="if(event.target===this) closeModal(this)">
 <div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-mosque"></i> وکیل موقوفات و آستان قدس رضوی</h3><button class="mclose" data-close>×</button></div>
+<div class="mhead"><h3><i class="fa-solid fa-mosque"></i> وکیل موقوفات و آستان قدس رضوی</h3><button class="mclose" onclick="closeModal(this)">×</button></div>
 <div class="mbody">
 <p>وکالت و مشاوره تخصصی در دعاوی موقوفات و اراضی آستان قدس رضوی در مشهد.</p>
 <h4>خدمات تخصصی</h4>
@@ -278,9 +275,9 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <!-- مودال قراردادها -->
-<div id="m-gharardad" class="modal">
+<div id="m-gharardad" class="modal" onclick="if(event.target===this) closeModal(this)">
 <div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-file-contract"></i> وکیل قراردادها در مشهد</h3><button class="mclose" data-close>×</button></div>
+<div class="mhead"><h3><i class="fa-solid fa-file-contract"></i> وکیل قراردادها در مشهد</h3><button class="mclose" onclick="closeModal(this)">×</button></div>
 <div class="mbody">
 <p>تنظیم، بررسی، تحلیل و نظارت بر اجرای انواع قراردادهای تجاری، پیمانکاری، صنعتی و فناوری در مشهد.</p>
 <h4>خدمات تخصصی</h4>
@@ -293,27 +290,16 @@ footer{text-align:center;padding:18px;font-size:12.5px;color:var(--mt);border-to
 </div>
 
 <script>
-// باز و بسته کردن مودال‌ها
-document.querySelectorAll('[data-open]').forEach(function(btn){
-  btn.addEventListener('click', function(e){
-    e.preventDefault();
-    var m = document.getElementById(this.getAttribute('data-open'));
-    if(m){ m.classList.add('open'); document.body.style.overflow='hidden'; }
-  });
-});
-document.querySelectorAll('.modal').forEach(function(m){
-  m.addEventListener('click', function(e){
-    if(e.target === m){ m.classList.remove('open'); document.body.style.overflow=''; }
-  });
-});
-document.querySelectorAll('[data-close]').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    this.closest('.modal').classList.remove('open');
-    document.body.style.overflow='';
-  });
-});
+function openModal(id){
+  var m = document.getElementById(id);
+  if(m){ m.classList.add('open'); document.body.classList.add('no-scroll'); }
+}
+function closeModal(el){
+  var m = el && el.closest ? el.closest('.modal') : el;
+  if(m) m.classList.remove('open');
+  document.body.classList.remove('no-scroll');
+}
 
-// دریافت و نمایش نظرات از گوگل شیت
 function esc(s){
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
@@ -335,9 +321,4 @@ window.showComments = function(data){
   var html = '';
   rows.forEach(function(row){
     var name = row.c[nameIdx] && row.c[nameIdx].v ? row.c[nameIdx].v : 'موکل محترم';
-    var text = row.c[textIdx] && row.c[textIdx].v ? row.c[textIdx].v : '';
-    if(!text) return;
-    html += '<div class="rev-card">' +
-              '<div class="rname"><i class="fa-solid fa-user"></i> ' + esc(name) + '</div>' +
-              '<div class="rtext">' + esc(text) + '</div>' +
-       
+    var text = row.c[tex
