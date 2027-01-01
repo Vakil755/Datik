@@ -83,10 +83,22 @@ header h2{font-size:19px;color:var(--gold);font-weight:700}
 .cl{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-top:30px}
 .cb{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:50px;font-size:14px;font-weight:600;background:var(--bg);border:1px solid var(--bd);transition:.3s;cursor:pointer}
 .cb i{font-size:18px;color:var(--gold)}
+
+/* بخش نظرات */
 .rev-invite{padding:55px 0 65px;background:var(--bg);border-top:1px solid var(--bd)}
-.rev-box{max-width:680px;margin:0 auto;background:var(--sf);padding:28px 24px;border-radius:15px;border:1px solid var(--bd);border-right:4px solid var(--gold);text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-.rev-box p{color:var(--mt);font-size:14.5px;line-height:1.9;margin-bottom:22px}
-.rev-box .cl{margin-top:0}
+.rev-box{max-width:600px;margin:0 auto;background:var(--sf);padding:28px 24px;border-radius:15px;border:1px solid var(--bd);border-right:4px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.rev-box>p{color:var(--mt);font-size:14px;text-align:center;line-height:1.9;margin-bottom:22px}
+.fg{margin-bottom:18px;text-align:right}
+.fg label{display:block;margin-bottom:8px;font-size:14px;color:var(--gold);font-weight:600}
+.fg input,.fg textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font-size:14px;font-family:inherit;transition:.25s}
+.fg input:focus,.fg textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.15)}
+.fg textarea{min-height:120px;resize:vertical}
+.rev-submit{width:100%;justify-content:center;background:var(--gold);color:#000;border:none;font-weight:800;cursor:pointer;padding:14px 22px;border-radius:50px;font-size:14.5px;display:inline-flex;align-items:center;gap:8px;font-family:inherit}
+.rev-status{display:none;margin-top:14px;padding:12px 14px;border-radius:10px;font-size:13.5px;text-align:center;line-height:1.7;border:1px solid var(--bd);background:rgba(212,175,55,.08);color:var(--gl)}
+.rev-status.ok{background:rgba(52,168,83,.12);border-color:#34a853;color:#a4e5b5}
+.rev-status.err{background:rgba(220,53,69,.12);border-color:#dc3545;color:#f1a8b1}
+.rev-status a{color:var(--gold);text-decoration:underline;font-weight:700}
+
 footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:1px solid var(--bd)}
 .fabs{position:fixed;bottom:25px;left:20px;display:flex;flex-direction:column;gap:12px;z-index:100}
 .fab{width:50px;height:50px;border-radius:50%;display:flex;justify-content:center;align-items:center;font-size:22px;color:#000;box-shadow:0 4px 15px rgba(0,0,0,.6);transition:.3s}
@@ -184,20 +196,25 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 </div>
 </div></section>
 
-<!-- بخش جدید: دعوت به ارسال تجربه و نظر (بدون فرم) -->
+<!-- بخش نظرات: فقط نام و متن نظر، ارسال با ایمیل -->
 <section class="rev-invite" id="revSection"><div class="wrap">
-<div class="st"><h2>نظرات و تجربه موکلین</h2></div>
+<div class="st"><h2>ارسال نظر و تجربه موکلین</h2></div>
 <div class="rev-box">
-  <p>
-    موکلین محترم می‌توانند تجربه همکاری خود با دفتر وکالت را از طریق راه‌های زیر برای ما ارسال کنند؛ پس از بررسی، نظر شما با احترام و با حفظ محرمانگی در همین صفحه منتشر خواهد شد. <br>
-    <span style="font-size:12.5px;color:var(--gold)">لطفاً از ارسال نام کامل یا جزئیات محرمانه پرونده خودداری فرمایید.</span>
-  </p>
-  <div class="cl">
-    <a href="https://t.me/Eghbali64" target="_blank" class="cb"><i class="fa-brands fa-telegram"></i> ارسال نظر در تلگرام</a>
-    <a href="https://eitaa.com/eghbali6425" target="_blank" class="cb"><i class="fa-solid fa-paper-plane"></i> ارسال نظر در ایتا</a>
-    <a href="mailto:abbaseghbali64@gmail.com?subject=%D8%AB%D8%A8%D8%AA%20%D9%86%D8%B8%D8%B1%20%D9%88%20%D8%AA%D8%AC%D8%B1%D8%A8%D9%87%20%D9%85%D9%88%DA%A9%D9%84&body=%D8%A8%D8%A7%20%D8%B3%D9%84%D8%A7%D9%85%0A%D9%86%D8%A7%D9%85%3A%20%0A%D9%85%D8%AA%D9%86%20%D9%86%D8%B8%D8%B1%3A%20" class="cb"><i class="fa-solid fa-envelope"></i> ارسال با ایمیل</a>
-    <a href="sms:09156522735?body=%D8%A8%D8%A7%20%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%86%D8%B8%D8%B1%20%D9%85%D9%86%20%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87%20%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C%20%D8%A8%D8%A7%20%D8%AF%D9%81%D8%AA%D8%B1%20%D9%88%DA%A9%D8%A7%D9%84%D8%AA%3A%20" class="cb"><i class="fa-solid fa-comment-sms"></i> ارسال با پیامک</a>
-  </div>
+  <p>موکلین محترم می‌توانند تجربه همکاری خود را از طریق فرم زیر ارسال کنند؛ پس از بررسی، نظر شما با احترام در همین صفحه منتشر خواهد شد. لطفاً از نوشتن نام کامل یا جزئیات محرمانه پرونده خودداری فرمایید.</p>
+  <form id="revForm" novalidate>
+    <div class="fg">
+      <label for="revName">نام و نام خانوادگی</label>
+      <input type="text" id="revName" required placeholder="نام شما...">
+    </div>
+    <div class="fg">
+      <label for="revMsg">متن نظر یا تجربه شما</label>
+      <textarea id="revMsg" required placeholder="نظر خود را بنویسید..."></textarea>
+    </div>
+    <button type="submit" id="revBtn" class="rev-submit">
+      <i class="fa-solid fa-paper-plane"></i> ارسال نظر
+    </button>
+    <div id="revStatus" class="rev-status"></div>
+  </form>
 </div>
 </div></section>
 
@@ -292,16 +309,4 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 <!-- مودال کیفری -->
 <div id="m-keyfari" class="modal">
 <div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-gavel"></i> وکیل کیفری در مشهد</h3><a href="#specSection" class="mclose">×</a></div>
-<div class="mbody txt">
-<p>دفاع تخصصی در پرونده‌های کیفری، مشاوره به متهم و شاکی و تنظیم لوایح دفاعیه در مراجع قضایی مشهد با رعایت کامل محرمانگی.</p>
-<h4>خدمات تخصصی</h4>
-<ul>
-<li>مشاوره در مراحل بازجویی و تحقیقات</li>
-<li>تنظیم لایحه دفاعیه و حضور در جلسات دادگاه</li>
-<li>طرح شکایت کیفری و پیگیری حقوق شاکی</li>
-<li>اعتراض به آراء و پیگیری در مراجع تجدیدنظر</li>
-</ul>
-<h4>سوالات متداول</h4>
-<ul>
-<li><b style="color:var(--gl)">چه زمانی مشورت کنیم؟</b> پیش از هر اظهارنظر یا امضای صورت‌جلسه، برای جل
+<div class="mhead"><
