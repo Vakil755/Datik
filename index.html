@@ -83,13 +83,6 @@ header h2{font-size:19px;color:var(--gold);font-weight:700}
 .cl{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-top:30px}
 .cb{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:50px;font-size:14px;font-weight:600;background:var(--bg);border:1px solid var(--bd);transition:.3s;cursor:pointer}
 .cb i{font-size:18px;color:var(--gold)}
-.rev{padding:60px 0 80px}
-.rbox{max-width:650px;margin:auto;background:var(--sf);padding:30px;border-radius:15px;border:1px solid var(--bd);box-shadow:0 10px 30px rgba(0,0,0,.5)}
-.rev-grid{display:grid;gap:15px;margin-top:15px}
-.rev-card{background:var(--bg);padding:18px 20px;border-radius:12px;border:1px solid var(--bd);border-right:4px solid var(--gold)}
-.rev-card .name{color:var(--gold);font-weight:700;margin-bottom:6px;font-size:14.5px}
-.rev-card .text{font-size:14px;color:var(--mt);line-height:1.8}
-.rev-note{text-align:center;color:var(--mt);font-size:13.5px;padding:15px}
 footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:1px solid var(--bd)}
 .fabs{position:fixed;bottom:25px;left:20px;display:flex;flex-direction:column;gap:12px;z-index:100}
 .fab{width:50px;height:50px;border-radius:50%;display:flex;justify-content:center;align-items:center;font-size:22px;color:#000;box-shadow:0 4px 15px rgba(0,0,0,.6);transition:.3s}
@@ -175,19 +168,6 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 </div>
 </div></section>
 
-<!-- بخش نظرات موکلین -->
-<section class="rev" id="revSection"><div class="wrap">
-<div class="st"><h2>نظرات موکلین</h2></div>
-<div class="rbox">
-  <div style="text-align:center;margin-bottom:15px">
-    <a href="#formModal" class="dbtn"><i class="fa-solid fa-pen"></i> ثبت نظر جدید</a>
-  </div>
-  <div id="reviewsContainer" class="rev-grid">
-    <div class="rev-note">در حال بارگذاری نظرات...</div>
-  </div>
-</div>
-</div></section>
-
 <section class="contact"><div class="wrap">
 <div class="st"><h2>رزرو مشاوره و ارتباط</h2></div>
 <p style="color:var(--mt);font-size:14px">جهت هماهنگی مشاوره حقوقی یا ارسال مدارک، از راه‌های زیر با ما در تماس باشید.</p>
@@ -205,16 +185,6 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 <div class="fabs">
 <a href="tel:09156522735" class="fab fp" title="تماس فوری"><i class="fa-solid fa-phone"></i></a>
 <a href="https://t.me/Eghbali64" target="_blank" class="fab ft" title="تلگرام"><i class="fa-brands fa-telegram"></i></a>
-</div>
-
-<!-- پنجره فرم ثبت نظر (گوگل فرم خودت) -->
-<div id="formModal" class="modal">
-<div class="mbox">
-<div class="mhead"><h3><i class="fa-solid fa-pen"></i> ثبت نظر جدید</h3><a href="#revSection" class="mclose">×</a></div>
-<div class="mbody" style="padding:0;background:#fff">
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfYYzGL5dOEdI5Lucvmb5SBl6Zy1lafsKZgTHlpmTXp4rSfRQ/viewform?embedded=true" style="width:100%;height:100%;border:none;min-height:70vh" frameborder="0" marginheight="0" marginwidth="0">در حال بارگذاری...</iframe>
-</div>
-</div>
 </div>
 
 <!-- مودال دادنامه -->
@@ -324,4 +294,34 @@ footer{text-align:center;padding:20px;font-size:13px;color:var(--mt);border-top:
 <!-- مودال اوقاف -->
 <div id="m-ogaf" class="modal">
 <div class="mbox">
-<d
+<div class="mhead"><h3><i class="fa-solid fa-mosque"></i> وکیل موقوفات و آستان قدس رضوی</h3><a href="#specSection" class="mclose">×</a></div>
+<div class="mbody txt">
+<p>وکالت و مشاوره تخصصی در دعاوی موقوفات، حقوق موقوفه و املاک و اراضی آستان قدس رضوی در مشهد، با پشتوانه پژوهش در مبانی فقهی و حقوقی موقوفات.</p>
+<h4>خدمات تخصصی</h4>
+<ul>
+<li>احیای حقوق موقوفه و اختلافات متولی و موقوفه</li>
+<li>دعاوی املاک و اراضی آستان قدس رضوی</li>
+<li>بررسی وقف‌نامه‌ها، سوابق ثبتی و واگذاری‌ها</li>
+<li>تنظیم لوایح تخصصی وقفی و مشاوره پیش از معامله</li>
+</ul>
+<h4>سوالات متداول</h4>
+<ul>
+<li><b style="color:var(--gl)">تفاوت با دعاوی ملکی عادی چیست؟</b> ماهیت وقفی و قوانین خاص، نیازمند بررسی دقیق وقف‌نامه و رویه قضایی است.</li>
+<li><b style="color:var(--gl)">قبل از معامله چه چیزی بررسی شود؟</b> وضعیت وقفی، شرایط واگذاری و محدودیت‌های قانونی ملک.</li>
+</ul>
+<a href="tel:09156522735" class="cta-mini"><i class="fa-solid fa-phone"></i> رزرو مشاوره تخصصی: ۰۹۱۵۶۵۲۲۷۳۵</a>
+</div>
+</div>
+</div>
+
+<!-- مودال قراردادها -->
+<div id="m-gharardad" class="modal">
+<div class="mbox">
+<div class="mhead"><h3><i class="fa-solid fa-file-contract"></i> وکیل قراردادها در مشهد</h3><a href="#specSection" class="mclose">×</a></div>
+<div class="mbody txt">
+<p>تنظیم، بررسی، تحلیل و نظارت بر اجرای انواع قراردادهای تجاری، پیمانکاری، صنعتی و فناوری در مشهد؛ با تکیه بر تجربه مدیریت حقوقی شرکت فرآورده‌های سیمان شرق و تحلیل ریسک‌های قراردادی.</p>
+<h4>خدمات تخصصی</h4>
+<ul>
+<li>تنظیم و بررسی قراردادهای تجاری، پیمانکاری و صنعتی</li>
+<li>مدیریت ریسک‌های حقوقی قراردادها</li>
+<li>بررسی حقوقی اسناد، تعهدات و ا
